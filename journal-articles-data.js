@@ -1477,8 +1477,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Adapting Marungko Sound Blending to English: A Cumulative Path from Decoding to Sentence Comprehension",
     "authors": [
-      "Jenny Castro"
+      "Gina Dominguez"
     ],
+    "authorDetails": {
+      "Gina Dominguez": "Tlll Kasibu east District"
+    },
     "articleType": "Review Article",
     "abstract": "Marungko-inspired materials introduce sounds in a purposeful sequence and move learners from letters to syllables, words, phrases, and sentences. This conceptual-design article proposes an orthographic-alignment framework for adapting that logic to English phonology, word meaning, grammar, and connected-text comprehension. It offers an audit matrix and a six-phase lesson cycle moving through oral sound analysis, grapheme mapping, blending, sentence reading, meaning construction, and encoding.",
     "keywords": [
@@ -1508,6 +1511,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Marina Binay-an"
     ],
+    "authorDetails": {
+      "Marina Binay-an": "Tlll, Masoc Elementary School, Bayombong, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "This study examined the assessment architecture of a 59-page illustrated foundational cookery manuscript. Structured document analysis mapped seven content units, their printed explanations, 153 scorable prompts, and the forms of learner evidence they solicit. Most assessment evidence is limited to recognition and recall, with insufficient demonstration, performance criteria, feedback, or reassessment. The article proposes a seven-unit evidence map and a four-part performance portfolio covering planning, monitored execution, product evidence, and reflective justification.",
     "keywords": [
@@ -1534,8 +1540,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Claim First, Method Second: A Six-Link Audit for Defensible Quantitative Education Research",
     "authors": [
-      "Sherlene Cabradilla"
+      "Sherleen Cabradilla"
     ],
+    "authorDetails": {
+      "Sherleen Cabradilla": "Tlll, Lupa Elementary School, Lupa, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Weak quantitative studies frequently originate before data collection, when research questions, variables, design, sampling, analysis, and conclusions are selected as separate tasks rather than as an aligned system. This conceptual article synthesizes a practical quantitative-research guide into an alignment framework for school-based inquiry. The framework begins with a claim target—description, association, prediction, group difference, or causation—and traces the evidence requirements of each target through variable specification, design choice, sampling, measurement, statistical analysis, and reporting. A claim-design matrix and a six-link alignment audit are proposed to prevent causal overreach, population overgeneralization, and statistical procedures that do not answer the stated question. The article clarifies that numerical data do not automatically guarantee objectivity, reliability, or generalizability; these qualities depend on design decisions and the quality of implementation. The framework is intended for planning, proposal review, and research instruction, while empirical evaluation is reserved for subsequent studies.",
     "keywords": [
@@ -1563,9 +1572,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Cultivating Enterprising Educators: A Community-Value Competency Framework for Teacher Preparation",
     "authors": [
-      "Marjorie Arroyo",
-      "Fernando Pacio"
+      "Marjorie Arroyo"
     ],
+    "authorDetails": {
+      "Marjorie Arroyo": "Tlll, Kasibu Central School, kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Entrepreneurship education is frequently reduced to business-plan writing or lists of desirable traits. This conceptual practice article offers a competency-based sequence moving students from self-awareness to opportunity recognition, disciplined experimentation, market engagement, and reflection on community value. It proposes a five-stage learning architecture, an aligned assessment strategy, and safeguards against trait essentialism and unsupported economic-impact claims.",
     "keywords": [
@@ -1593,8 +1604,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Diagnosing How Children Compare Numbers: An Evidence-Centered Grade 3 Learning Progression",
     "authors": [
-      "Sunny Bando"
+      "Sunny Binando"
     ],
+    "authorDetails": {
+      "Sunny Binando": "School Head, Napo-Tuyak National High School, Kayapa, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Strategic intervention materials are most useful when instructional tasks and assessment evidence are aligned to a clear learning progression. This article conducts a design analysis of a Grade 3 mathematics intervention on comparing whole numbers up to 10,000. Rather than treating correct symbol selection as the sole outcome, the proposed progression distinguishes prerequisite place-value knowledge, comparison strategy, symbolic fluency, number-line interpretation, contextual transfer, and error correction. Assessment cards from the source are reorganized into an evidence-centered cycle of elicitation, interpretation, feedback, and enrichment. A diagnostic error taxonomy is presented for digit-count errors, misaligned-place errors, first-difference errors, symbol-reversal errors, equality errors, and contextual-reasoning errors. The article also identifies inconsistencies in the source that demonstrate why answer-key moderation and item validation are essential. The resulting framework supports formative use of intervention materials while making no unsupported claim about measured achievement effects.",
     "keywords": [
@@ -1651,8 +1665,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Language-Responsive Scaffolding for Comparing Multi-Digit Numbers in Grade 3",
     "authors": [
-      "Elijah Samsudin"
+      "Jane Bangyad"
     ],
+    "authorDetails": {
+      "Jane Bangyad": "Tlll, Lupa Elementary School, Lupa, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Comparing multi-digit numbers requires learners to coordinate number words, base-ten structure, symbolic notation, and spatial magnitude. These demands become more visible when instruction is delivered through a learner's familiar language while formal mathematical symbols remain shared across languages. This conceptual article analyzes an Ilokano Grade 3 Strategic Intervention Material on comparing numbers up to 10,000 and reorganizes its place-value charts, relation symbols, number lines, guided tasks, assessments, and enrichment activities into a language-responsive representational sequence. The sequence moves from contextual language to decomposed quantity, aligned place value, relational symbol, and number-line position. Analysis identifies productive design features as well as mathematical statements that require editorial correction before classroom reuse. A five-phase scaffold and teacher questioning protocol are proposed to help learners explain why one number is greater than, less than, or equal to another. The article offers a source-grounded framework for improving conceptual coherence without claiming unmeasured gains in achievement.",
     "keywords": [
@@ -1682,6 +1699,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Manny Bulahao"
     ],
+    "authorDetails": {
+      "Manny Bulahao": "Tlll, Malabing Elementary School, malabing, kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Entrepreneurship education can become overly declarative when learners memorize traits, ownership forms, planning steps, and advertising types without making decisions under uncertainty. This conceptual article develops a case-based, performance-assessment design organized around noticing opportunities, mobilizing resources, testing value, and communicating a defensible venture decision. It proposes a progressive venture portfolio, authentic evidence, and analytic rubrics while separating entrepreneurial learning from business success.",
     "keywords": [
@@ -1711,6 +1731,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Leticia Guinsiman"
     ],
+    "authorDetails": {
+      "Leticia Guinsiman": "Professor lll, IFSU Tinoc Campus, Tinoc, Ifugao"
+    },
     "articleType": "Review Article",
     "abstract": "A literature review is often taught as a preliminary collection of sources, yet its more important function is to construct a defensible research problem. This conceptual article reframes reviewing as an architecture of claims, relationships, and unresolved questions. It distinguishes six review purposes and proposes a workflow for delimiting the problem space, retrieving and evaluating evidence, coding claims, synthesizing relationships, and converting tensions into research questions.",
     "keywords": [
@@ -1740,6 +1763,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Reysan Dugay"
     ],
+    "authorDetails": {
+      "Reysan Dugay": "Tlll, KNAS, kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Quantitative analysis is credible only when the numbers entering it represent the intended constructs and the sampled observations support the population claim. This conceptual article develops an evidence-centered protocol for school-based quantitative research from a practical research guide. The protocol links construct definition, sampling, instrument development, administration, data quality, and statistical analysis through a chain of validity evidence. It distinguishes target population from accessible population and analytic sample; separates reliability from validity; and treats missing data, response processes, scoring, and assumption checks as integral parts of the study rather than technical afterthoughts. A measurement-risk matrix and a staged instrument-review process are proposed for student researchers and advisers. The article argues that statistical sophistication cannot rescue weak measurement or biased selection and that transparent reporting should include uncertainty, effect magnitude, and data-quality decisions. The protocol is a methodological synthesis, not a report of collected participant data.",
     "keywords": [
@@ -1798,6 +1824,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Marjorie Puguon"
     ],
+    "authorDetails": {
+      "Marjorie Puguon": "T1, Kasibu Central School, kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Community entrepreneurship is frequently taught as the search for a promising idea, yet a viable opportunity requires evidence of a customer problem, an implementable solution, a sustainable operating model, and acceptable social consequences. This conceptual article develops a structured opportunity-screening framework integrating community-needs inquiry, capability review, external analysis, resource fit, value-proposition testing, and small-scale validation. A five-gate screening matrix and field-interview protocol are proposed.",
     "keywords": [
@@ -1827,6 +1856,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Leticia Guinsiman"
     ],
+    "authorDetails": {
+      "Leticia Guinsiman": "Professor lll, IFSU Tinoc Campus, Tinoc, Ifugao"
+    },
     "articleType": "Review Article",
     "abstract": "Research methods courses often present qualitative and quantitative inquiry as competing traditions or lists of procedures to memorize. This conceptual article proposes design alignment as a more productive organizing principle. It connects five decisions—the problem, research questions, evidence, analytic procedures, and warranted claims—and offers a classroom sequence, practical alignment audit, and assessments for proposal development and formative feedback.",
     "keywords": [
@@ -1854,8 +1886,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Training Gaps, Coaching Needs, and Action Research Participation: A Tiered Capacity-Building Model for Infanta District",
     "authors": [
-      "Naomi Fayne De Leon"
+      "Arcelie Benito"
     ],
+    "authorDetails": {
+      "Arcelie Benito": "Tlll, Kasibu Central School, kasibu, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "This article analyzes barriers reported by 39 research coordinators and research enthusiasts in Infanta District, Quezon, during School Year 2022-2023 and translates the results into a tiered capacity-building model. Ten challenge statements were rated on a four-point scale. Applying the scale declared in the source instrument, the overall mean of 2.53 is classified as Serious. The highest barriers were insufficient action research training (M = 3.42) and reluctance associated with lack of training (M = 3.31). Lack of process background (M = 3.17), need for coaching (M = 3.14), difficulty distinguishing action from basic research (M = 2.85), and limited ability to assist colleagues (M = 2.79) were also Serious. The reported association between competence and challenges was moderate and positive, r = .56; using n = 39, the derived two-tailed test gives p < .001 and r² = .314. The direction should not be interpreted causally: more engaged or more competent participants may recognize more barriers. A three-tier model is proposed, combining foundational research literacy, coached manuscript production, and peer research leadership.",
     "keywords": [
@@ -1882,9 +1917,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Validating Student Microventures: An Evidence-Based Model for Product Positioning and Market Communication",
     "authors": [
-      "Marjorie Arroyo",
-      "Fernando Pacio"
+      "Marcelina Pacio"
     ],
+    "authorDetails": {
+      "Marcelina Pacio": "Tlll, Lupa Elementary School, Lupa, kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Student entrepreneurship projects often culminate in attractive promotions before learners establish whether a product solves a meaningful problem. This conceptual practice article develops an evidence-driven market-to-message framework connecting customer problem, value proposition, minimum product evidence, selling conversation, and channel-appropriate message. It proposes a traceable claim system, classroom implementation sequence, and rubric focused on evidence, coherence, ethics, and iteration.",
     "keywords": [
@@ -1913,8 +1950,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Appetizer Skills Beyond Recall: A Competency-Evidence Audit for Grade 9 Cookery",
     "authors": [
-      "Rhomer Gonzales"
+      "Rosemarie Copero"
     ],
+    "authorDetails": {
+      "Rosemarie Copero": "Tlll, Alloy Elementary School, Alloy, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "This study examined whether a 20-page Grade 9 cookery workbook on appetizers provides evidence of the competencies it intends to develop. A structured document analysis mapped stated outcomes, lesson content, practice tasks, answer keys, and the culminating performance task against principles of constructive alignment, authentic assessment, and competency-based training. The workbook contains four lessons on kitchen tools and equipment, cleaning compounds, appetizer classification, and storage techniques. Its visual tool guides, short practice sets, localized appetizer prompt, and requirement to document work can support independent review. However, the assessed evidence is dominated by 77 selected-response, matching, identification, labeling, and word-reconstruction items, compared with one practical task. Several outcomes use performance verbs, yet most lesson checks verify recognition or recall. The culminating task is internally inconsistent: it asks learners to prepare appetizers but one target specifies a simple sandwich; its five stated percentage weights total 130%; the performance bands omit portions of the 0-100 range; and broad terms such as relevance and presentation are not anchored in directly observable product or process evidence. The activity also relies heavily on photographs, which cannot by themselves verify sanitation, sequencing, temperature control, knife technique, or independent performance. No field-test data, scorer agreement, learner outcomes, or validation records were supplied, so effectiveness cannot be inferred. The article proposes an evidence chain that links each competency to a task, observable performance conditions, product and process criteria, feedback, and reassessment. It also presents a three-stage assessment package consisting of a mise-en-place check, monitored production, and a short oral or written justification. The workbook offers a practical foundation, but publication and classroom adoption require re-aligned outcomes, authentic practice within every lesson, a defensible analytic rubric, model responses, accessibility improvements, and staged content and user validation.",
     "keywords": [
@@ -1942,8 +1982,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Assessing Service as Integrated Practice: An Evidence-Centered Model for Food and Beverage Competence",
     "authors": [
-      "Sally Vicente"
+      "Edelita I. Bullong"
     ],
+    "authorDetails": {
+      "Edelita I. Bullong": "Alloy Elementary School, Alloy, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Competency-based training in food and beverage service must determine whether a learner can integrate knowledge, technical skill, communication, timing, hygiene, and judgment in a live service sequence. Written self-checks and performance checklists are useful, but neither automatically produces a valid judgment of occupational competence. This conceptual-design article analyzes a 2023 competency-based learning module for Food and Beverage Services NC II as an instructional artifact. The module organizes preparation for dining-room service through information sheets, self-checks, task sheets, performance criteria, recognition of prior learning, and facilitator-supported practice. Building on that architecture, the article proposes an evidence-centered assessment system that connects competency outcomes to authentic service tasks, observable quality criteria, assessor prompts, feedback, and decisions about readiness. It distinguishes component practice from integrated performance and replaces single-snapshot judgment with a small portfolio of evidence collected across reservations, station preparation, table setup, and ambiance management. Two design tools are offered: an assessment blueprint aligning claims, tasks, evidence, and threats to validity; and an observation protocol that separates nonnegotiable safety or service conditions from dimensions that require professional judgment. The framework emphasizes repeated sampling, assessor calibration, learner self-evaluation, and recognition of prior learning supported by current evidence. It does not report trainees, scores, or intervention effects. Its contribution is a transparent and testable design for moving from checklist completion toward defensible judgments about workplace readiness.",
     "keywords": [
@@ -1973,6 +2016,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Michael Feliciano"
     ],
+    "authorDetails": {
+      "Michael Feliciano": "Tlll, Alloy Elementary School, Alloy, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Team effectiveness is often discussed through the language of unity, trust, and cohesion. These qualities matter, but they do not by themselves specify how interdependent work should be coordinated. A cohesive team can still duplicate effort, miss handoffs, conceal unique information, or adapt too slowly when conditions change. This conceptual review develops the ALIGN framework to connect human behavior in groups with the operating requirements of coordinated performance. Building from the uploaded Human Behavior in Organizations manuscript and integrating established research on team effectiveness, team processes, implicit coordination, information sharing, team diagnostics, and virtuality, the framework identifies five design tasks: Articulate purpose and outcomes; Link interdependent roles; Integrate information and shared mental models; Govern interaction and conflict; and Navigate transitions and review. The model treats coordination as a dynamic accomplishment rather than a stable team trait. It emphasizes that roles require interfaces, information requires integration, and cohesion requires task discipline. The article proposes an operating cycle across transition, action, and reflection phases and offers diagnostic questions for co-located, hybrid, and distributed teams. It also distinguishes adaptive coordination from excessive standardization: teams need enough structure to anticipate one another's needs while retaining the capacity to revise plans when tasks, membership, or context change. Because the article reports no original empirical study, its propositions are presented as testable directions rather than findings. ALIGN provides managers, educators, and researchers with a practical vocabulary for designing teams whose members can coordinate reliably without sacrificing learning and adaptation.",
     "keywords": [
@@ -2000,8 +2046,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Competence and Challenges Encountered by Research Enthusiasts in Infanta District: Basis for Research Capacity Building",
     "authors": [
-      "Ramil Borreo"
+      "DR. Ramil A. Borreo"
     ],
+    "authorDetails": {
+      "DR. Ramil A. Borreo": "MTl, Binulasan Integrated School"
+    },
     "articleType": "Research Article",
     "abstract": "Every teacher has struggled with how to conduct an action research since doing one requires the right abilities and extra time to plan and complete it. As a result, few teachers engage in action research. To dive into this issue, the researcher attempted to conduct a research investigation with a focus on the competence and challenges encountered by the research enthusiasts in conducting an action research in Infanta District of School Year 2022-2023. The aim of this research was also to propose a research capacity building. The researcher used purposive sampling, employing descriptive-quantitative method. The results revealed that the research enthusiasts assessed their competence as Slightly Competent as reflected by the overall mean of 2.14. Meanwhile, one item was evaluated where the research enthusiast was not competent, which is about making an introduction using the CARS Model. The challenges encountered by the research enthusiasts were interpreted as Slightly Serious with an overall weighted mean of 2.53. Four problems were identified as Serious: not knowing the difference between action research and basic research, needing guidance in preparing a research paper, needing technical assistance, and lacking background in the action-research process. Two Very Serious challenges were also identified: lack of training in action research and reluctance to conduct research resulting from that lack of training. The computed correlation coefficient was 0.56, signifying a considerable moderate correlation. Therefore, the research enthusiasts' competence registered a relationship with the challenges they encountered. To address the serious and very serious problems, the paper proposes a research capacity-building program designed to help research enthusiasts overcome the challenges encountered in conducting action research.",
     "keywords": [
@@ -2057,6 +2106,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Lanie Cudiamat"
     ],
+    "authorDetails": {
+      "Lanie Cudiamat": "Tlll Macalong Elementary School, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Organizations frequently describe hiring as a search for the best candidate, yet the phrase conceals a demanding measurement problem: best for which work, according to which evidence, combined by which rule, and reviewed against which outcome? This conceptual-design article transforms a broad instructional manuscript on recruitment and selection into an auditable model for evidence-centered hiring. The source presents job analysis, recruitment channels, applicant screening, interviewing, selection methods, job offers, onboarding, inclusion, legal concerns, informal sponsorship, and technology. The present article narrows that breadth to one argument: selection quality depends on a traceable chain connecting work requirements to assessment content, scoring, decision rules, and post-hire review. A six-stage system is proposed: define work, specify evidence, standardize collection, combine scores, document decisions, and learn from outcomes. The article explains why job analysis must govern what is assessed; why interviews should use common, behaviorally anchored questions; why work samples and other predictors require evidence appropriate to their intended use; and why mechanical score combination ordinarily offers greater consistency than unaided holistic judgment. Two practical tools are introduced: a job-evidence alignment matrix and a decision-audit record. The model also identifies common failure modes, including vague fit criteria, method shopping, compensatory decisions made after scores are known, and technology that automates an undefined process. The article does not report applicants, scores, or organizational outcomes. It offers a testable design proposition for teaching, small-enterprise practice, and future validation research.",
     "keywords": [
@@ -2086,6 +2138,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Claire Osias"
     ],
+    "authorDetails": {
+      "Claire Osias": "Tl Bua Integrated School, Bua, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Recruitment and selection communicate what an organization considers worthy, whose participation it facilitates, and whether authority is exercised through explainable rules. This conceptual article develops a legitimacy-centered approach to fair hiring from an instructional manuscript covering recruitment strategy, screening, interviews, selection methods, diversity and inclusion, legal concerns, informal sponsorship, and technology. Rather than treating fairness as an audit performed after a hiring decision, the article organizes it across four moments of the applicant journey: access to opportunity, treatment during assessment, explanation of decisions, and governance of data and technology. A model of procedural legitimacy is proposed in which job relevance, consistency, voice, transparency, respectful treatment, reviewability, and data restraint reinforce both applicant dignity and decision quality. The analysis distinguishes outreach from preferential treatment, candidate experience from entertainment, and algorithmic consistency from demonstrated fairness. It also reframes the padrino or sponsorship problem: referrals may expand information and access, but sponsor influence should never alter criteria, scoring, or review. Two tools are provided: an applicant-journey fairness map and a governance checklist for technology-assisted hiring. The article argues that fair hiring is not secured by identical treatment alone; organizations must provide comparable opportunity to demonstrate job-relevant capability while addressing barriers that make formal equality misleading. No applicant data, organizational sample, or outcome comparison is reported. The contribution is a practical and researchable design for recruitment systems that seek talent without sacrificing inclusion, trust, or accountability.",
     "keywords": [
@@ -2113,8 +2168,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Making Algorithmic Invariants Visible: A Python-Based Pedagogy for Data Structures and Algorithms",
     "authors": [
-      "Regina Mendoza"
+      "Engr. Naomi Asendiente Bajao"
     ],
+    "authorDetails": {
+      "Engr. Naomi Asendiente Bajao": "Director, Management Information Office, Cebu Technological University, Tuburan Campus"
+    },
     "articleType": "Review Article",
     "abstract": "Data structures and algorithms courses frequently assess whether a program runs while leaving the reasoning that makes the program correct largely implicit. This conceptual-design article develops an invariant-centered pedagogy from A Practical Python Approach to Data Structures and Algorithms, an instructional guide that introduces Python, algorithm analysis, arrays, linked lists, stacks, queues, sorting, and trees. The source is analyzed as a curriculum artifact rather than as evidence of learning outcomes. The article argues that an invariant—a condition that must remain true at a defined point in an operation—can connect concrete traces, structural diagrams, Python code, and correctness explanations. It proposes a four-phase learning cycle: trace a state transition, explain the preserved relation, implement the operation, and test attempts to violate the relation. The cycle is applied to indexed sequences, linked structures, stacks, queues, binary search, sorting, and tree traversal. Two design tools are provided: an invariant map that specifies observable learner evidence and common diagnostic errors, and a lesson protocol that distinguishes prediction, execution, explanation, and revision. The framework treats visualization as a reasoning aid rather than as a display and uses Python's readable syntax to reduce incidental notation while retaining explicit attention to representation, mutation, aliasing, and computational cost. The central claim is theoretical and pedagogical: implementation becomes more transferable when learners can state what must remain true, locate where code preserves it, and use counterexamples to repair their model. Classroom effectiveness remains a question for future empirical evaluation.",
     "keywords": [
@@ -2142,8 +2200,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Making Employee Voice Actionable: The SPEAK System for Psychological Safety and Organizational Learning",
     "authors": [
-      "Rowel Binalgan"
+      "Napoleonl Binalgan"
     ],
+    "authorDetails": {
+      "Napoleonl Binalgan": "Tlll Lupa Elementary School, Lupa, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Organizations often possess more operational knowledge than their formal reports reveal. Employees notice weak procedures, emerging risks, customer frustrations, and possibilities for improvement, yet hierarchy and interpersonal risk can keep those observations unspoken. This conceptual review develops the SPEAK framework to explain how organizations can convert upward communication into a dependable learning process. Drawing on the uploaded Human Behavior in Organizations manuscript as a thematic foundation and integrating established research on psychological safety, employee voice, silence, inclusive leadership, and ethical leadership, the framework specifies five linked practices: Signal access and leader openness; Protect interpersonal safety; Enable promotive and prohibitive voice; Act on issues visibly; and Keep feedback and learning loops. The argument is that invitations to speak are insufficient when employees cannot predict how leaders will receive, evaluate, and respond to their input. A credible voice system therefore requires both a relational climate and an operating process. The article distinguishes psychological safety from comfort, voice from routine communication, and responsiveness from agreement. It also identifies ethical boundaries: anonymity cannot substitute for accountable leadership, confidentiality should be limited and explained, and harmful or unlawful conduct requires protected escalation beyond ordinary team dialogue. The SPEAK framework offers managers a practical architecture for meetings, reporting channels, decision records, and follow-through while providing researchers with propositions that can be tested across hierarchical, professional, and hybrid work settings.",
     "keywords": [
@@ -2171,8 +2232,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Safe by Design: A Hazard-Control and Risk-Communication Audit of a Grade 9 Cookery Workbook",
     "authors": [
-      "Naomi Casibang"
+      "Genelyn C. Leal"
     ],
+    "authorDetails": {
+      "Genelyn C. Leal": "EdD.Head teacher, Roxas National High School"
+    },
     "articleType": "Research Article",
     "abstract": "Food-safety instruction should enable learners to recognize hazards, apply controls, verify conditions, and respond to deviations. This study conducted a risk-oriented document analysis of a 20-page Grade 9 cookery workbook on appetizers. The audit examined personal hygiene, cross-contamination, cleaning and sanitizing chemicals, time-temperature control, storage and packaging, and emergency communication. The workbook appropriately introduces cleaning agents, tool sanitation, illness exclusion, container selection, refrigeration, hair restraints, and several contamination-prevention ideas. It also includes a practical food-preparation task. Nevertheless, its safety messages are mainly labels and general rules rather than operational controls. The chemical lesson names ammonia, chlorine, carbolic acid, disinfectants, soap, and a proprietary sanitizer but does not consistently specify label compliance, food-contact suitability, dilution, contact time, ventilation, personal protective equipment, secure storage, spill response, or the prohibition against mixing products. Cleaning, sanitizing, and disinfecting are not adequately distinguished. Storage instruction defines refrigeration, cold storage, and chilling without measurable temperature limits, thermometer use, date marking, cooling procedures, or corrective action. Cross-contamination receives scattered attention, while allergen communication and traceability are absent. The final rubric does not make food safety a separate critical dimension; presentation can therefore outweigh unsafe process evidence. No safety validation, classroom observation, learner data, or incident record was supplied, so safety competence and instructional effectiveness cannot be inferred. Using the World Health Organization's Five Keys, Codex hygiene principles, Philippine food-safety law, worker-protection guidance, and the FDA Food Code as review anchors, the article proposes a hazard-control lesson architecture and a stop-correct-document assessment rule. Publication should follow expert review, chemical-label verification, local-policy alignment, usability testing, and monitored pilot implementation.",
     "keywords": [
@@ -2200,8 +2264,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Verifying Python Algorithms: A Three-Layer Model of Contracts, Tests, and Complexity Evidence",
     "authors": [
-      "Helen Jacinto"
+      "Engr. Naomi Asendiente Bajao"
     ],
+    "authorDetails": {
+      "Engr. Naomi Asendiente Bajao": "Director, Management Information Office, Cebu Technological University, Tuburan Campus"
+    },
     "articleType": "Review Article",
     "abstract": "A runnable implementation is not yet a trustworthy algorithm. Trust requires explicit claims about behavior, evidence that challenges those claims, and performance measurements whose design supports the conclusion drawn from them. This conceptual-methodological article uses A Practical Python Approach to Data Structures and Algorithms as a curricular foundation for a verification-oriented approach to Python implementations of arrays, linked lists, stacks, queues, sorting routines, and trees. The source is examined as an instructional artifact; no learner data or benchmark results are inferred. The proposed framework joins three forms of evidence: correctness contracts, systematic tests, and empirical complexity checks. Contracts state preconditions, postconditions, and representation rules. Example-based tests target boundaries and failure modes, while property-based and metamorphic relations provide reusable oracles when exact expected outputs are costly to enumerate. Complexity claims are examined through input families, scale, repeated measurements, environment control, and plots interpreted alongside asymptotic analysis. Two practical tools are presented: a test-oracle matrix for core DSA components and a protocol for producing defensible timing evidence. The article distinguishes functional correctness from structural validity, deterministic results from measurement variability, and observed growth from proof of asymptotic complexity. It argues that students and practitioners should be taught to report what was claimed, how it was challenged, what remains uncertain, and which evidence would change the conclusion. The framework is intended for laboratory instruction, code review, and future empirical study; it makes no unsupported claim that a particular implementation or teaching intervention is effective.",
     "keywords": [
@@ -2231,6 +2298,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Alan P. Nebrida"
     ],
+    "authorDetails": {
+      "Alan P. Nebrida": "NVSU Bambang Campus"
+    },
     "articleType": "Research Article",
     "abstract": "Students often learn first-order differential equations as a catalogue of solution techniques, making method selection difficult when equations are embedded in engineering contexts. This article develops a decision framework that connects equation structure, solution method, initial conditions, and physical interpretation. Drawing on an instructional worktext in elementary differential equations, the synthesis distinguishes separable, first-order linear, exact, homogeneous-substitution, and Bernoulli forms, then integrates these forms with four application families: exponential growth and decay, Newtonian cooling, well-mixed tanks, and simple RC/RL circuits. The article proposes a sequence of structural tests, demonstrates why several equivalent-looking equations require different transformations, and emphasizes dimensional and limiting-value checks. Its central contribution is a model-method-verification triad that treats differential-equation solving as engineering modeling rather than symbolic manipulation. The framework can guide lesson design, worked examples, and analytic rubrics, while empirical evaluation is reserved for subsequent classroom studies.",
     "keywords": [
@@ -2258,8 +2328,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Beyond the Right Answer: The REASON Framework for Teaching Ethical Deliberation in General Education",
     "authors": [
-      "Stephanie Pudiquet"
+      "Risalinda Coloma"
     ],
+    "authorDetails": {
+      "Risalinda Coloma": "Tlll Antutot Elementary School"
+    },
     "articleType": "Review Article",
     "abstract": "Ethics courses often introduce moral theories and then ask students to apply a fixed sequence to dilemmas. A sequence can make reasoning visible, but it may also encourage the mistaken belief that ethical judgment is an algorithm that converts facts and principles into one uncontested answer. This conceptual-pedagogical article analyzes a college Ethics worktext as an instructional source and develops the Reconstruct-Enumerate-Articulate-Search-Own-Notice (REASON) framework for ethical deliberation in general education. The framework retains the worktext's emphasis on facts, issues, principles, alternatives, consequences, and decisions while adding stakeholder mapping, role responsibility, uncertainty, safeguards, implementation, and post-decision review. REASON asks learners to reconstruct the situation and distinguish evidence from assumption; enumerate affected parties, claims, relationships, and authority; articulate values and test the case through consequences, duties and rights, justice, virtue, care, and the common good; search for alternatives that reduce avoidable harm and preserve legitimate claims; own a publicly defensible decision and implementation plan; and notice outcomes, objections, and reasons for revision. Two analytical tools accompany the framework: a comparison of ethical lenses and an assessment map that connects each stage with an observable student product and a characteristic reasoning error. The article argues that case-based ethics should assess the quality of deliberation rather than agreement with an instructor's preferred conclusion. Strong work identifies morally relevant facts, represents perspectives fairly, applies more than one lens without merely listing theories, responds to counterarguments, respects legal and professional constraints without equating legality with morality, and specifies who should act, when, and under what safeguards. The contribution is an instructional design framework rather than an empirical claim about learning gains. It offers a transparent way to connect moral theory, cultural context, professional roles, moral courage, and accountable action across multidisciplinary college programs.",
     "keywords": [
@@ -2289,6 +2362,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Eleanor Bullong"
     ],
+    "authorDetails": {
+      "Eleanor Bullong": "Tlll Antutot Elementary School"
+    },
     "articleType": "Research Article",
     "abstract": "This study examined the instructional architecture, mathematical integrity, and publication readiness of Teaching Math in the Primary Grades (E-Math-1), a learning module for prospective elementary teachers. A structured qualitative document analysis was conducted on the 68-page manuscript embedded in the supplied similarity-report PDF. The analysis inventoried lesson components and coded content coverage, mathematical knowledge for teaching, task demand, assessment and feedback, accuracy, editorial consistency, accessibility, and validation evidence. The module contains ten lessons: one institutional orientation, seven mathematics-content units, and two pedagogy-focused units on lesson planning and teaching approaches. All ten lessons state outcomes and use a pre-assessment-to-assessment sequence; nine explicitly include a culminating activity. Its strongest feature is the deliberate connection of content review with professional application. Learners analyze lesson plans, design materials, construct learning packages, reflect on inclusive practice, and prepare demonstrations alongside work on place value, rounding, money, whole-number operations, fractions, decimals, and geometry. The recurring sequence gives the resource coherence and supports active production rather than reading alone. However, most mathematical exposition privileges rules and procedures over representations of learner thinking. Several assessment prompts are broad, lack scoring criteria or explanatory feedback, and sometimes ask prospective teachers to perform primary-level procedures without analyzing misconceptions or alternative strategies. The audit also found consequential content and production defects: an incorrect rounding rule, a decimal place-value example with mismatched digits, an incomplete ascending-order example, ambiguous decimal-comparison prompts, inconsistent lesson numbering, omission of geometry from the table of contents, extensive language and notation errors, and no complete reference list. No expert validation, readability study, accessibility audit, field-test data, or learner outcomes were supplied; effectiveness therefore cannot be inferred. The module is a substantial practice-oriented draft with clear teacher-education value, but it requires mathematical review, curriculum mapping, representational enrichment, analytic rubrics, editorial correction, accessible digital production, and staged validation before formal publication or outcome claims.",
     "keywords": [
@@ -2318,6 +2394,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Phoebe Paraguas"
     ],
+    "authorDetails": {
+      "Phoebe Paraguas": "Tlll KNAS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Grade 6 reading modules often contain sound activities but leave teachers to infer how those activities work together. This conceptual-design article examines Reading Enhancement for the Development of Learners, a five-day module organized around The Legend of the Guava, and asks how its vocabulary, oral reading, comprehension, assessment, and summary-writing tasks can become a coherent learning progression. The analysis treats the module as an instructional artifact rather than as evidence of learner achievement. It maps each task to the reading process it is intended to support, identifies points where repetition can be converted into responsive practice, and proposes a seven-part pathway: prepare meaning, model fluent reading, rehearse language, read with a purpose, discuss evidence, compose a synthesis, and diagnose the next instructional need. The pathway preserves the module's practical sequence while strengthening links among word knowledge, fluency, comprehension, metacognition, and writing. Two design tools are offered: a coherence audit for reviewing lesson components and an evidence map that aligns learner products with instructional decisions. Particular attention is given to vocabulary depth, purposeful repeated reading, the distinction between skills and strategies, question quality, and the analytic use of summary writing. The article argues that a reading module becomes instructionally powerful not by accumulating activities but by making the contribution of each activity visible, cumulative, and responsive to learner evidence. The proposed design is suitable for classroom adaptation and future evaluation, but no claim of effectiveness is made without implementation data.",
     "keywords": [
@@ -2345,8 +2424,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Economic Ideas in Context: A Comparative Framework for Reading the History of Economic Thought",
     "authors": [
-      "Jesigen Lunag"
+      "Christopher D. Balubayan"
     ],
+    "authorDetails": {
+      "Christopher D. Balubayan": "EdD. University of Southeastern Philippines"
+    },
     "articleType": "Review Article",
     "abstract": "The history of economic thought is often taught as a sequence of famous economists and increasingly sophisticated theories. That sequence is useful, but it can encourage presentism: earlier writers are judged mainly by how closely they anticipated modern economics, while the institutional problems and moral vocabularies that gave their arguments meaning disappear. This historical-conceptual article develops a comparative framework for reading economic ideas in context. It reorganizes an instructional manuscript, History of Economic Thought: Then and Beyond, around five questions: What historical context made an economic problem salient? What problem was the writer trying to explain? What assumptions were made about persons, institutions, and knowledge? What mechanism connected causes to outcomes? What practical or normative prescription followed? Applied from ancient and medieval reflections through mercantilism, classical political economy, marginalism, Keynesian macroeconomics, and postwar pluralism, the framework reveals both discontinuity and cumulative insight. Economic thought did not advance through a simple replacement of error by truth; it changed as the object of inquiry moved among household governance, commercial power, production and distribution, allocation, aggregate instability, institutions, and bounded choice. The framework supports historically responsible comparison without treating all doctrines as equally valid. For teaching, it turns chronology into structured analytical practice. For policy analysis, it clarifies that disagreements frequently arise from different problem definitions and institutional assumptions, not only from competing estimates. The article concludes that history of economic thought remains useful when it is taught as contextual reasoning rather than as a museum of discarded ideas.",
     "keywords": [
@@ -2374,8 +2456,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Navigating Workplace Grievances: A Procedural and Legal Readiness Audit for Philippine Labor Education",
     "authors": [
-      "Ervin Lumidao"
+      "Jessie Manuel"
     ],
+    "authorDetails": {
+      "Jessie Manuel": "Tlll Lupa Elementary School, Lupa, asibu, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "This study evaluated how a Philippine labor relations textbook prepares learners to distinguish, process, and resolve workplace grievances. A structured qualitative document analysis examined the 104-page Labor Relations and Negotiation manuscript, with close coding of Chapter IV on grievances and Chapter VII on remedies. The audit considered conceptual precision, procedural completeness, jurisdictional routing, authentic practice, assessment evidence, legal currency, and publication readiness. The source differentiates dissatisfaction, complaint, and grievance; identifies economic, working-condition, supervisory, policy, and interpersonal triggers; proposes an eight-step managerial response; and introduces human-resources intervention, mediation, counseling, arbitration, and Katarungang Pambarangay. These features create an accessible prevention-to-resolution narrative and appropriately emphasize recognition, investigation, documentation, consistency, appeal, training, and root-cause review. However, the text does not consistently distinguish a grievance in the broad human-resources sense from the technical grievance machinery used for disputes over a collective bargaining agreement or company personnel policies. The sequence omits the shop steward or bargaining representative, contractual steps and time limits, automatic referral of unresolved technical grievances to voluntary arbitration, and the Single Entry Approach for labor and employment issues. Mediation and conciliation are treated as interchangeable without qualification; arbitration is described too generally; and the barangay pathway is presented without adequate jurisdictional limits or exceptions. Chapter IV ends with only three recall questions, while Chapter VII contains no applied case, form, process map, model settlement, or analytic rubric. The manuscript also requires correction of terminology, statutory references, grammar, and source documentation. No expert legal validation, learner-performance data, or classroom field test was supplied, so instructional effectiveness cannot be inferred. The article proposes a five-route decision model, evidence-centered learning tasks, and staged legal, editorial, accessibility, and user validation. The chapters provide a useful introductory foundation, but publication requires sharper legal distinctions, current institutional pathways, authentic case practice, and assessment criteria.",
     "keywords": [
@@ -2403,8 +2488,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Planning Defensible Quantitative Studies in Senior High School",
     "authors": [
-      "Genesis Catalino"
+      "Joseph T. Gudelos"
     ],
+    "authorDetails": {
+      "Joseph T. Gudelos": "EdD, MT1 Nemesio-Epifania Taneo Memorial Senior High School, Lapu-Lapu City, Cebu"
+    },
     "articleType": "Review Article",
     "abstract": "Senior high school quantitative-research instruction often presents research designs, sampling methods, instruments, and statistical procedures as separate topics. Students may consequently select a test from a list after data collection rather than build a coherent chain from the research question to a warranted conclusion. This conceptual-pedagogical article analyzes a Practical Research 2 instructional text and develops the Articulate-Link-Inspect-Gauge-Narrate (ALIGN) framework for quantitative research planning. ALIGN asks student researchers to Articulate the question, target quantity or relationship, and intended claim; Link the claim to a defensible design, population, variables, comparison, and time structure; Inspect measurement validity, sampling, data provenance, and ethical protections; Gauge the analysis through estimands, descriptive displays, assumptions, effect sizes, uncertainty intervals, sensitivity checks, and appropriately interpreted statistical evidence; and Narrate conclusions whose language, scope, and transparency match the evidence. The framework corrects three recurrent misconceptions: that a large sample automatically produces representativeness, that reliability alone establishes validity, and that statistical significance proves practical importance or causation. Two instructional tools accompany the framework: a stage-by-stage alignment audit and a question-to-claim matrix for description, estimation, group comparison, paired change, association, prediction, and causal inquiry. The article argues that statistical technique should be chosen only after the target claim, design, measurement scale, dependence structure, and data quality are specified. For school-based studies, methodological rigor also requires proportionate ethics: voluntary participation, understandable consent or assent procedures, privacy protection, minimized burden, and clear limits on access and reuse. ALIGN is offered as an instructional design framework, not as an empirical demonstration of improved research performance. It can support proposal development, protocol review, data-analysis planning, results writing, oral defense, and revision. Its central contribution is a visible claim-evidence chain that allows teachers, students, and reviewers to locate exactly where a quantitative conclusion is strengthened, weakened, or exceeded by the design.",
     "keywords": [
@@ -2432,8 +2520,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Reasoning-Rich Mathematics Tasks for the Intermediate Grades",
     "authors": [
-      "Jhing Urdusa"
+      "Arcelie O. Benito"
     ],
+    "authorDetails": {
+      "Arcelie O. Benito": "Tlll, Kasibu Central Sschool, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Prospective elementary teachers need more than the ability to obtain correct answers. They must identify the mathematical structure of a problem, anticipate how learners may interpret it, select and connect representations, preserve productive cognitive demand, guide discussion, and use evidence from student work to revise instruction. This conceptual-pedagogical article analyzes an instructional worktext for Teaching Mathematics in the Intermediate Grades and develops the Build-Reveal-Interpret-Design-Guide-Evaluate (BRIDGE) framework for converting content review into teachable mathematical tasks. The framework asks a prospective teacher to Build a precise learning goal and verify the mathematics; Reveal the underlying quantities, relationships, units, and generalizable structure; Interpret the concept through connected representations and likely student strategies; Design a contextual task that permits reasoning without hiding the target idea; Guide classroom discourse by anticipating, monitoring, selecting, sequencing, and connecting student responses; and Evaluate evidence, feedback, and task revision. BRIDGE integrates pedagogical content knowledge, mathematical proficiency, task-cognitive-demand research, formative assessment, and official curriculum expectations. Two practical tools accompany the framework: a stage-by-stage design map linking teacher products to quality checks, and a domain audit illustrating its use with fractions, decimals, measurement, polygons, and geometric measurement. The article argues that a completed lesson plan is insufficient evidence of readiness if its objectives, tasks, representations, questions, and assessments are not mathematically aligned. Strong teacher-education work should expose common misconceptions, require explanations and comparisons, distinguish contextual realism from decorative word problems, and preserve units and referents throughout computation. The proposed framework is an instructional design contribution rather than an empirical claim about learning gains. It offers a transparent basis for coursework, microteaching, lesson study, portfolio assessment, and future research on how prospective teachers transform subject-matter knowledge into instruction that supports conceptual understanding, procedural fluency, strategic competence, adaptive reasoning, and productive disposition.",
     "keywords": [
@@ -2461,8 +2552,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Teaching Collective Bargaining Through Simulation: A Design Analysis and Seven-Phase Negotiation Laboratory for Labor Relations Courses",
     "authors": [
-      "Marvin Dulay"
+      "Love Joy Kafilas"
     ],
+    "authorDetails": {
+      "Love Joy Kafilas": "Tlll KNAS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "This study examined the collective-bargaining role-play embedded in Labor Relations and Negotiation and developed a more assessable negotiation laboratory for undergraduate labor-relations instruction. Structured qualitative document analysis focused on Chapter III, Labor Organizations, and Chapter VI, Conflict and Negotiation, while tracing objectives, role information, bargaining issues, decision points, outputs, and debrief questions. The source simulation assigns union and employer bargaining committees, union members, and nonunion bargaining-unit employees. The union seeks a five-percent wage increase and two additional vacation days; management authorizes no more than three percent but may offer four percent if one vacation day is surrendered. Teams prepare separately, bargain for five minutes, present a tentative deal for a union-member vote, and discuss representation and satisfaction. The exercise's strengths are recognizable stakeholder roles, asymmetrical mandates, package trade-offs, a ratification step, and reflection on voice. It creates a compact experience of distributive tension and demonstrates that negotiators are accountable to constituencies. Its instructional evidence is nevertheless weak. The scenario provides no costing data, bargaining history, contract language, ground rules, legal and ethical briefing, priorities, reservation points, alternatives to agreement, caucus protocol, impasse procedure, observer instrument, written memorandum, or analytic rubric. The two-variable design encourages splitting differences more than diagnosing interests or creating value, while the five-minute deadline compresses preparation, exploration, package bargaining, and documentation. The manuscript discusses active listening and conflict types elsewhere but does not deliberately integrate those skills into the bargaining exercise. It also supplies no baseline, post-simulation assessment, performance criteria, learner data, or field-test evidence; learning effectiveness cannot be claimed. Drawing on collective-bargaining standards and negotiation-simulation research, the article proposes a seven-phase laboratory: doctrine and context, role preparation, costing and mandate design, bargaining protocol, negotiation and caucus, tentative agreement and ratification, and structured debrief with individual transfer. The revised design preserves the source's accessible role-play while adding authenticity, process control, comparable evidence, feedback, and staged validation.",
     "keywords": [
@@ -2492,6 +2586,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Leonor Fronda"
     ],
+    "authorDetails": {
+      "Leonor Fronda": "Tlll KNAS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Review Article",
     "abstract": "Local legends can make literacy instruction culturally recognizable, but familiarity alone does not make a lesson culturally responsive or intellectually demanding. This conceptual article analyzes the use of The Legend of the Guava in Reading Enhancement for the Development of Learners, a Grade 6 teacher's guide and module, and develops a dialogic reading-to-writing design for cultural and ethical inquiry. The analysis focuses on how prompts position learners in relation to the story: as retrievers of information, recipients of a fixed moral, interpreters of evidence, or participants who can examine perspective, power, and cultural meaning. A five-move cycle is proposed: locate the story in cultural context, interpret character and consequence, complicate the apparent moral, deliberate across perspectives, and recompose understanding in writing. The cycle extends the module's literal and evaluative questions by requiring textual evidence, attention to voice and omission, respectful comparison with community knowledge, and revision of claims after discussion. It also addresses risks in teaching folklore, including presenting culture as uniform, reproducing stigmatizing descriptions, treating supernatural causation as uncontested fact, and using opinion questions without evidentiary standards. Two tools are provided: a question architecture for dialogic inquiry and an analytic guide for assessing cultural grounding, evidence, reasoning, perspective, and written communication. The article argues that legends are most educationally powerful when learners are invited to appreciate cultural inheritance while also examining how narratives construct values and social relations. The proposed design is a classroom-ready scholarly proposition; its effects must be established through future implementation research.",
     "keywords": [
@@ -2519,9 +2616,13 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "A Decision Framework for Selecting, Applying, and Reporting Statistical Methods in Senior High School Quantitative Research",
     "authors": [
-      "Mohamad T. Simpal",
+      "Mohamad T. Simpal PhD",
       "Arjey B. Mangakoy"
     ],
+    "authorDetails": {
+      "Mohamad T. Simpal PhD": "MTl, Esperanza National High School, Sultan Kudarat",
+      "Arjey B. Mangakoy": "Tl Esperanza National High School"
+    },
     "articleType": "Review Article",
     "abstract": "Statistical analysis is often taught as a sequence of software commands, yet defensible quantitative research depends first on alignment among the research question, study design, measurement level, sampling process, assumptions, and intended inference. This methodological review synthesizes the instructional content of Statistics Made Easy into a decision framework for senior high school research. The framework organizes analysis into six linked decisions: define the inferential target; identify the design and dependence structure; classify variables and measurement levels; select descriptive summaries; choose an inferential procedure; and report estimates, uncertainty, assumptions, and substantive meaning. It distinguishes frequency-based description, summaries of Likert-type responses, Pearson correlation, independent- and paired-samples t-tests, and one-way analysis of variance with multiplicity-controlled post-hoc comparisons. Particular attention is given to recurring errors: treating ordinal categories as automatically interval-scaled, selecting tests from software menus without checking design assumptions, reporting p = 0.000, equating statistical significance with practical importance, and interpreting association as causation. A compact selection matrix and reporting templates translate the framework into classroom and manuscript practice. The article argues that statistical literacy at the secondary level is strengthened when computation follows design reasoning and when results are communicated through effect estimates, confidence intervals, transparent assumption checks, and context-sensitive interpretation.",
     "keywords": [
@@ -2552,6 +2653,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Arjellyn Maddawat"
     ],
+    "authorDetails": {
+      "Arjellyn Maddawat": "LET, Kasibu TESDA"
+    },
     "articleType": "Review Article",
     "abstract": "Keeping records is commonly presented in elementary agricultural education as the act of writing down dates, animal counts, feed use, growth, mortality, treatments, expenses, and sales. Although these entries are important, copying them into a form does not by itself constitute record literacy. Learners also need to understand why a field is recorded, how observations become comparable, how missing or inconsistent entries weaken interpretation, and how a record supports an accountable decision. This conceptual-pedagogical article analyzes Keeping Updated Records of Growth/Progress on Animal/Fish Raising as an instructional source and develops the Recognize-Establish-Capture-Organize-Review-Decide (RECORD) framework for Grade 6 Technology and Livelihood Education. The framework connects authentic animal and fish production contexts with data literacy, experiential learning, formative assessment, animal welfare, and basic enterprise reasoning. It distinguishes eight record domains: identification, growth and production, feeding, health and treatment, breeding, inventory and movement, mortality and loss, and finance. For each domain, the article specifies a decision purpose and a minimum set of fields. It further proposes a six-stage learning sequence in which pupils recognize the decision a record must inform, establish the animal or group being observed, capture dated and standardized observations, organize entries for retrieval, review patterns and exceptions, and decide on a justified next action. The framework treats paper records as legitimate learning technologies and reserves digital tools for situations in which they improve retrieval, calculation, or feedback. Assessment evidence therefore includes not only completeness but also identity consistency, measurement quality, traceable corrections, interpretation, and decision justification. The article contributes an instructional design method rather than empirical estimates of learner achievement. It offers teachers a disciplined way to transform a record-keeping module into inquiry that integrates agriculture, numeracy, literacy, ethics, and evidence-based decision-making without requiring a commercial farm or advanced software.",
     "keywords": [
@@ -2579,8 +2683,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Faculty Digital Competence and Organizational Commitment as Correlates of Accreditation Readiness: A Historical Baseline from Information Technology Programs in Western Visayas",
     "authors": [
-      "Rose May Cora P. Lagon"
+      "Rose May Cora P. Lagon PhD"
     ],
+    "authorDetails": {
+      "Rose May Cora P. Lagon PhD": "Western Visayas"
+    },
     "articleType": "Research Article",
     "abstract": "This article reappraises cross-sectional data collected in academic year 2011-2012 from non-accredited information technology programs in state universities and colleges in Western Visayas, Philippines. The original study surveyed 154 faculty members using an 86-item computer-technology competence instrument and a 30-item organizational-commitment instrument. One program head from each of 31 campus programs completed the faculty-area checklist of the Accrediting Agency of Chartered Colleges and Universities in the Philippines. Faculty reported high competence (M = 4.55, SD = 0.45) and commitment (M = 4.67, SD = 0.33). Reconstructing the program-level readiness estimate from the six provincial summaries yielded M = 4.35 (SD = 0.58), within the study's “highly ready” band. Accreditation readiness was not associated with aggregated faculty competence (r = -0.075, p = .687) or commitment (r = 0.104, p = .579). The results suggest that strong individual self-ratings do not necessarily correspond to documented program capacity for external quality assurance. Interpretation must remain cautious because the evidence is historical and self-reported, the modified instruments lack reported psychometric coefficients, raw data were unavailable, and the dissertation contains inconsistencies in the readiness sample and summary statistics. The study is most useful as a historical baseline and as a rationale for contemporary replication using current accreditation standards, direct performance evidence, and multilevel analysis.",
     "keywords": [
@@ -2610,6 +2717,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Gee Ann E. Serdena"
     ],
+    "authorDetails": {
+      "Gee Ann E. Serdena": "Ilo Ilo City"
+    },
     "articleType": "Research Article",
     "abstract": "This study examined the instructional design of Increasing Reading Power 3, a 102-page self-learning resource containing ten Grade 3 reading-comprehension modules. A structured document analysis coded each module for curriculum alignment, strategy explanation, vocabulary and background support, guided and independent practice, formative feedback, transfer tasks, accessibility, and editorial quality. All ten modules included explicit objectives, a brief comprehension-strategy explanation, activation of prior knowledge, vocabulary preparation, a reading selection, learner reflection, three stages of practice, an answer key, and an open-ended application task. The skill sequence covered noting details, sequencing, main idea, cause and effect, prediction, conclusion, inference, comparison, fact and opinion, and fantasy and reality. These competencies substantially correspond to the Philippine Grade 3 English curriculum and progress from text retrieval toward inferential and critical classification. Strengths included a predictable learner-friendly routine, contextualized stories, graphic organizers, self-monitoring prompts, and frequent written transfer. Limitations included the absence of readability evidence, expert validation, classroom field testing, rubrics for open responses, differentiated or accessible alternatives, and action-oriented feedback. Recurrent mechanical and labeling errors and inconsistent selection-level attribution also require correction. The module is best viewed as a promising instructional-design case, not evidence of effectiveness. A revised edition should undergo professional copyediting, copyright and source verification, expert review, readability assessment, accessibility revision, and pilot testing with Grade 3 learners.",
     "keywords": [
@@ -2639,6 +2749,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Risalinda Coloma"
     ],
+    "authorDetails": {
+      "Risalinda Coloma": "Tlll, Antutot Elementary School, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "This study examined the instructional design of Find and Analyze to Get Me, a 13-page Strategic Intervention Material (SIM) intended to support Grade 6 learners in solving routine and non-routine problems involving multiplication of decimals and mixed decimals, including money. A structured qualitative document analysis coded the material for curriculum alignment, problem-solving structure, worked-example design, task breadth, cognitive demand, assessment and feedback, mathematical accuracy, editorial quality, and accessibility. The corpus contained one strategy overview, four fully worked examples, two assessment cards, two enrichment cards, a 20-response answer key, and a brief reference card. The material's principal strength is its stable five-part routine: identify what is asked, identify the given facts, select an operation, write a number sentence, and state the answer. Four contextualized worked examples make this routine visible and may reduce unnecessary processing for learners who need explicit guidance. However, all eight mathematical tasks are single-step and routine, seven use money contexts, and every product pairs a decimal or money amount with a whole-number multiplier. The assessment and enrichment cards retain the same five multiple-choice prompts, so they measure recognition of the scaffold more strongly than independent construction of a solution. The audit also identified one incorrect answer-key entry, imprecise use of the term decimal points, inconsistent units and notation, language errors, and incomplete source documentation. No learner data, expert-validation report, readability evidence, or field-test results were supplied; consequently, effectiveness cannot be inferred. The SIM is best regarded as a promising worked-example resource that requires mathematical and editorial correction, broader task variation, gradual fading of support, explanatory feedback, accessibility improvements, and staged validation before outcome claims or large-scale use.",
     "keywords": [
@@ -2668,6 +2781,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Jossanth Vicente"
     ],
+    "authorDetails": {
+      "Jossanth Vicente": "RCE"
+    },
     "articleType": "Review Article",
     "abstract": "Generative artificial intelligence (GenAI) can explain statistical concepts, propose analyses, generate code, and draft interpretations, but fluent outputs can conceal fabricated references, invalid assumptions, privacy risks, and reasoning that learners cannot defend. This conceptual review develops the VERIFY framework for responsible GenAI use in senior high school quantitative research. Drawing on human-centred AI guidance, K-12 AI education research, statistical reporting principles, and scholarship on large language models, the framework assigns GenAI a bounded role across six actions: Verify the question and data provenance; Examine measurement and design; Review assumptions and alternatives; Independently reproduce computations; Fact-check claims and citations; and Yield a transparent human-authored interpretation. The framework maps appropriate assistance across the research cycle and proposes process portfolios, oral defenses, prompt-and-output logs, and reproducible files as assessment evidence. It treats AI literacy and statistical literacy as mutually reinforcing: learners need statistical knowledge to audit AI output, while supervised AI dialogue can expose misconceptions and support explanation. Responsible integration therefore requires neither uncritical adoption nor blanket prohibition, but designs in which verification is observable and consequential.",
     "keywords": [
@@ -2697,6 +2813,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Felisa T. Ubaldo"
     ],
+    "authorDetails": {
+      "Felisa T. Ubaldo": "Tlll KNAS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Research Article",
     "abstract": "A learning activity sheet on formatting text and paragraphs in Microsoft Word provides a useful starting point for basic digital-skills instruction, particularly where learners rely on printed modules, shared computers, mobile office applications, or intermittent teacher support. Procedural directions alone, however, do not ensure transferable digital literacy. This conceptual case analysis examines the supplied Grade 8 activity sheet for coherence, outcome-task alignment, platform dependence, accessibility, feedback, and authentic performance. The analysis identifies five design tensions: an Excel-related activity embedded in a Word lesson; recall-heavy assessment that only partially measures document-production skill; instructions tied to one desktop interface; unequal access to devices and printing; and language or item ambiguities that weaken validity. In response, the article proposes the TRACE framework: Target an observable performance, Represent the process through accessible alternatives, Activate learning through modeled and guided practice, Check performance with usable feedback, and Extend competence across platforms and authentic tasks. A redesigned instructional sequence shows how the original content can be retained while shifting from command recognition toward purposeful document creation. The framework supports teachers, learning-resource evaluators, and publishers who adapt digital-skills materials for low-resource and device-diverse settings.",
     "keywords": [
@@ -2724,8 +2843,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Institutions Behind the Presidency: The SCOPE Lens on Philippine Executive Power",
     "authors": [
-      "Victoria Baguilat"
+      "Victoria Baguilat PhD"
     ],
+    "authorDetails": {
+      "Victoria Baguilat PhD": "Pl Malabing Elmentary School"
+    },
     "articleType": "Review Article",
     "abstract": "Accounts of Philippine presidents often proceed as a succession of biographies, elections, and accomplishments. Such narratives are accessible but can obscure the institutional question that gives executive history its analytical value: what made an officeholder authoritative, what constrained that authority, and how did executive power reach and answer to society? This conceptual-historical article analyzes The Evolution of Philippine Politics and Governance as an instructional source and develops the Source-Constraints-Organization-Public Accountability-Executive Succession (SCOPE) framework. The framework compares executive authority across precolonial polities, Spanish and American colonial administration, the First Republic, the Commonwealth, the Japanese-sponsored Second Republic, the constitutional and authoritarian transformations associated with the 1973 order, the 1986 transition, and the 1987 constitutional republic. The analysis argues that Philippine executive development was neither a linear transfer from datu to president nor a simple progression toward democracy. It involved institutional layering: local leadership, imperial command, colonial bureaucracy, revolutionary sovereignty, electoral legitimacy, emergency authority, and constitutional checks accumulated, competed, and were repeatedly reorganized. SCOPE distinguishes five dimensions: the source of executive authority; legal and political constraints; organizational reach; mechanisms of public accountability; and rules governing succession, incapacity, and emergency. It also supplies a source-criticism protocol for teaching politically sensitive history. This protocol is necessary because repeated instructional claims may rest on disputed evidence, as demonstrated by the officially delisted Code of Kalantiaw narrative. The article contributes an analytical method rather than new archival findings or measured classroom outcomes. It enables students and researchers to compare institutions across regimes without reducing political history to praise or condemnation of individual leaders.",
     "keywords": [
@@ -2755,6 +2877,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Genevive D. De Leon"
     ],
+    "authorDetails": {
+      "Genevive D. De Leon": "Tlll Ambaguio District"
+    },
     "articleType": "Research Article",
     "abstract": "Seriation—the ordering of objects by a quantitative attribute—is a foundational form of early mathematical reasoning. This instructional design report examines Math-Maayos, Math-Masaya!, a 26-page print Strategic Intervention Material (SIM) developed for the Philippine kindergarten competency on arranging objects by size and length and describing comparative relations. A structured qualitative document analysis examined five domains: curriculum alignment, developmental progression, representation and engagement, assessment coherence, and accessibility and implementation. The artifact contains four guide cards, two activity cards, two assessment cards, one enrichment card, response-reflection prompts, answer keys, and a reference card. Analysis showed a coherent progression from recognizing contrasting attributes to using comparative and superlative language, ordering three objects, and completing visual sequences. The Filipino-language directions, recurring bear-family context, and cut-color-draw tasks support familiarity and active participation. Assessment tasks are closely aligned with the stated competency, but the material would be strengthened by explicit mastery criteria, a scoring guide, alternative response modes, reduced dependence on color and fine-motor skills, and documented expert and learner validation. The report offers a reproducible framework for reviewing teacher-developed SIMs while carefully distinguishing design quality from demonstrated learning effectiveness. The material is suitable for supervised remedial or supplementary use; claims of impact require subsequent field evaluation.",
     "keywords": [
@@ -2784,6 +2909,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Lanzer Aquino"
     ],
+    "authorDetails": {
+      "Lanzer Aquino": "Architect"
+    },
     "articleType": "Review Article",
     "abstract": "Agricultural crops production is learned most meaningfully when students connect technical knowledge with soil, tools, plants, markets, and community practice. A workbook can support this connection, but a sequence of activities does not automatically produce coherent experiential learning. This conceptual article analyzes Agricultural Crops Production: Student Workbook for Grades 10 and 11 as an instructional source and develops the Frame-Act-Record-Make Meaning (FARM) cycle for place-based agricultural education. The source workbook contains 21 activities involving garden-site analysis, mapping, hand tools, container gardening, indirect planting, soil, personal protective equipment, the Philippine agricultural economy, farmers, marketing, insects, community entrepreneurs, crop maturity, planting distance, harvesting, farm-production surveys, economic analysis, and insecticide-label inquiry. These tasks are reorganized into four instructional domains: agroecological observation; safe crop-production practice; agricultural enterprise and community knowledge; and evidence-based production inquiry. FARM supplies the missing process that links them. Students frame a local problem and criteria for success, act through supervised performance or community investigation, record observable evidence, and make meaning through analysis, feedback, recommendation, and transfer. The article proposes a task-to-evidence assessment chain, safety and ethics gates for fieldwork, and a minimum implementation architecture for schools with different levels of land, equipment, and community access. Its contribution is a design framework, not a claim of measured learning effects. The framework positions the workbook as a bridge among competency standards, school-garden practice, community knowledge, and reflective judgment while preserving teacher responsibility for localization, safety, consent, and assessment quality.",
     "keywords": [
@@ -2813,6 +2941,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Jesigen Lunag"
     ],
+    "authorDetails": {
+      "Jesigen Lunag": "LGU Kasibu"
+    },
     "articleType": "Review Article",
     "abstract": "Organizations frequently possess strategic plans but lack a reliable mechanism for converting analysis into coordinated action and corrective learning. The difficulty is especially pronounced in resource-constrained organizations, where a small leadership group, limited information systems, and competing operational demands can separate planning from execution. This conceptual article develops the Diagnose-Align-Execute-Learn (DAEL) framework by integrating established ideas from industry analysis, the resource-based view, mission and objective alignment, strategy implementation, the balanced scorecard, strategic control, and contingency planning. The source instructional manuscript, Fundamentals of Strategic Management: An Introductory Course, supplied the initial process architecture; canonical strategy literature was used to refine its theoretical logic. DAEL treats strategy as a closed management cycle rather than a periodic planning document. Diagnosis tests external conditions and internal capabilities. Alignment converts strategic intent into a limited portfolio of objectives and resource commitments. Execution assigns ownership, milestones, decision rights, and operating routines. Learning compares results with assumptions, activates corrective or contingent action, and renews the next diagnosis. Two design features distinguish the framework: explicit handoff gates between stages and a traceability chain linking every initiative to an objective, indicator, owner, and review decision. The article explains the framework, identifies predictable breakdowns, and proposes a minimum viable governance system suitable for small firms, cooperatives, educational institutions, local public organizations, and nonprofits. DAEL is offered as a testable conceptual model, not as evidence of performance effects.",
     "keywords": [
@@ -2842,6 +2973,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Daves Baltazar"
     ],
+    "authorDetails": {
+      "Daves Baltazar": "IT"
+    },
     "articleType": "Review Article",
     "abstract": "Artificial intelligence (AI) can accelerate research, but speed alone does not establish scholarly usefulness. A tool is useful only when its contribution to quality, efficiency, reproducibility, or accessibility exceeds the costs of verification and the risks introduced into the research record. This conceptual article examines AI use across problem formulation, literature discovery, research design, data preparation, analysis, interpretation, and scholarly communication. It distinguishes specialized analytical systems from general-purpose generative AI and argues that their value is task-dependent. AI is well suited to expanding search vocabulary, organizing candidate literature, drafting code, detecting patterns, proposing alternative explanations, and improving language. It is unreliable when treated as an authority for citations, methods, numerical results, or final interpretations. To convert this distinction into an operational process, the article develops the VISTA framework: Validate the task and permissible use; Investigate evidence through authoritative sources; Structure the method and analysis under human control; Test every consequential output; and Account for material AI use and human responsibility. Two tools accompany the framework: a research-cycle risk map and a minimum verification record. The analysis integrates literature on AI-assisted scientific discovery, language-model hallucination, research transparency, publication ethics, and fairness. It concludes that AI's most defensible role is augmentation rather than epistemic delegation. Researchers may delegate bounded operations, but they cannot delegate responsibility for the question, evidence, method, interpretation, or published claim. The framework offers researchers, reviewers, and institutions a proportionate basis for evaluating AI-supported work without assuming that all uses are either harmless or unacceptable.",
     "keywords": [
@@ -2872,6 +3006,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Marivic Ballatong"
     ],
+    "authorDetails": {
+      "Marivic Ballatong": "TIC, Kasibu East District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Academic performance during distance education cannot be interpreted responsibly from grades alone. Changes in task access, adult assistance, assessment conditions, curriculum coverage, and grading policy can alter reported performance even when underlying learning moves differently. This conceptual review separates four questions: whether learners encountered the intended content, whether they could demonstrate knowledge independently, which prerequisite skills are missing, and whether gaps are widening across groups. Evidence through 2021 is organized into a Learning-Gap Diagnostic Map linking curriculum opportunity, common assessment, error pattern, and recovery priority. The framework discourages deficit labels based on one score and recommends a small set of low-stakes anchor tasks, item-level diagnosis, evidence of assistance, and repeated checks after intervention. It distinguishes a missed opportunity to learn from a persistent misconception and treats learner strengths as part of recovery planning. The article does not estimate national or local learning loss. Its contribution is a method for converting uncertain performance evidence into defensible instructional decisions without confusing emergency grades with comparable achievement measures.",
     "keywords": [
@@ -2900,6 +3037,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Lovejoy Kafilas"
     ],
+    "authorDetails": {
+      "Lovejoy Kafilas": "Tlll KNAS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Conceptual Review",
     "abstract": "For a microbusiness, adopting cashless payment or online selling is not completed by opening an account or social-media page. A transaction must remain reliable from discovery and order confirmation through payment, fulfillment, reconciliation, and recovery. This conceptual review organizes evidence available through 2021 into a Digital Transaction Reliability Ladder. The framework explains why promotional reach can grow while losses, disputes, and owner workload also increase. It recommends a minimum catalog, explicit order and cutoff rules, separate verification of payment, documented fulfillment, daily reconciliation, customer-data limits, and fallback routes for connectivity or platform failure. Adoption should be staged according to customer need, transaction volume, fees, device access, fraud exposure, and the owner's capacity to maintain records. Cash remains a legitimate parallel option where exclusion would otherwise occur. The article does not estimate adoption rates or profitability and does not endorse a specific provider. Its contribution is a task-based method for deciding whether a digital channel creates dependable sales rather than merely online presence.",
     "keywords": [
@@ -2926,8 +3066,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Agricultural Production and Supply-Chain Disruptions During the Pandemic",
     "authors": [
-      "Jocelyn Napaod"
+      "Joy Caronilla"
     ],
+    "authorDetails": {
+      "Joy Caronilla": "MTll Abatan Elementary School, Dupax del Norte"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Pandemic disruptions in agriculture did not occur at one point. They moved through input access, farm labor and timing, aggregation, transport, exchange, and market information. This conceptual review proposes a Farm-to-Market Continuity Map for locating the earliest broken function and selecting a response that protects both food availability and producer livelihood. Evidence available through 2021 shows that aggregate production figures can conceal losses caused by delayed seed or feed, labor restrictions, rejected perishables, fragmented permits, missing buyers, and weak demand signals. The framework treats supply chains as coordinated services rather than a line of commodities. It recommends time-critical input classification, shared production calendars, temporary aggregation protocols, harmonized transport documents, explicit transaction terms, and two-way market feedback. Digital platforms are considered useful only when payment, grading, logistics, and dispute resolution are defined. The article does not estimate output, price, or income effects. Its contribution is an operational map for distinguishing production constraints from coordination failures and for designing continuity measures around perishability and timing.",
     "keywords": [
@@ -2954,8 +3097,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Assessment Integrity in Online and Modular Classes",
     "authors": [
-      "Adrian Paolo Lim"
+      "Julita Benosa"
     ],
+    "authorDetails": {
+      "Julita Benosa": "MTl Siguem Elementary School, kasibu West District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Assessment integrity in online and modular classes is often framed as preventing cheating, although integrity also depends on whether the task measures the intended learning, preserves learner authorship, records relevant process, and supports a proportionate judgment. This conceptual review proposes an Assessment Evidence Integrity Model with five links: construct clarity, authentic task design, transparent conditions, corroborated authorship, and defensible interpretation. Evidence available through 2021 suggests that surveillance-heavy solutions can create privacy and access problems while failing to improve poor assessment design. The framework recommends varied application tasks, learner explanations, staged drafts, oral or written corroboration, assistance declarations, and low-stakes sampling across time. Security controls should be selected according to consequence and risk, with accessible alternatives and data minimization. The article distinguishes misconduct from collaboration, resource use, and household assistance permitted by design. It does not estimate dishonesty or validate an assessment system. Its contribution is a layered method for producing trustworthy evidence without assuming that one invigilated event is the only route to integrity.",
     "keywords": [
@@ -2982,8 +3128,11 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "journalId": "national-research-journal",
     "title": "Community-Based Livelihood Programs for Families Affected by COVID-19",
     "authors": [
-      "Rommel Sacramento"
+      "Alice Dulnuan"
     ],
+    "authorDetails": {
+      "Alice Dulnuan": "Tlll Domang Elementary School, Kasibu West District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Community livelihood programs can provide relief, but an activity is not viable merely because participants receive training, equipment, or start-up capital. This conceptual review proposes a Livelihood Viability Ladder that moves from household stabilization to capability, a tested market offer, a workable operating system, financial control, and resilient transition. Evidence through 2021 suggests that crisis programs fail when they begin with a standard product, count distribution as success, ignore care and health constraints, or provide debt before demand and cash flow are understood. The framework recommends participatory screening of household goals and constraints, small market tests, transparent group roles, unit-cost and cash-horizon tools, buyer and supply alternatives, and predefined continuation or exit decisions. Community institutions are positioned as coordinators and accountability structures, not substitutes for customer demand. The article distinguishes social protection from enterprise finance and warns against shifting market risk to vulnerable families. It does not estimate income effects or evaluate a named program. Its contribution is a staged method for determining whether support should stabilize, test, strengthen, scale, redesign, or stop a livelihood activity.",
     "keywords": [
@@ -3012,6 +3161,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Renaleth Watan"
     ],
+    "authorDetails": {
+      "Renaleth Watan": "Tlll Logpond Elementary School"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Vaccine awareness is often treated as a communication endpoint, although recognizing a vaccine does not establish confidence, intention, access, or completion. This conceptual review separates those stages and examines community acceptance using evidence available through 2021. It proposes a Vaccine Acceptance Pathway that begins with exposure to understandable information, proceeds through source appraisal and personal deliberation, and ends with feasible access and follow-through. The pathway explains why message volume alone cannot resolve mistrust, why stated willingness can coexist with missed vaccination, and why respectful conversation must be paired with convenient service. It recommends segmenting questions rather than labeling people as simply hesitant, documenting rumor patterns without repeating them carelessly, using trusted messengers within clear clinical boundaries, and monitoring drop-off between registration, first contact, and completed doses. The article does not estimate acceptance in a locality or prescribe a universal message. It offers a framework for designing and evaluating community vaccination communication without confusing awareness with action.",
     "keywords": [
@@ -3040,6 +3192,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Fe Butay"
     ],
+    "authorDetails": {
+      "Fe Butay": "TIC Labni Elementary School"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Digital literacy in remote education is often reduced to device operation, although successful participation requires teachers, parents, and learners to complete connected tasks with different responsibilities. This conceptual review proposes a Shared Digital Task Ecosystem organized around access, operation, information judgment, communication, safety, and repair. Evidence through 2021 suggests that a platform can be technically available while learning fails because files are too large, instructions are fragmented, sources are unreliable, privacy expectations are unclear, or users have no recovery route after an error. The framework maps each recurring school task across the three actors and assigns one accountable process owner. It recommends performance-based support, low-bandwidth alternatives, common file and message conventions, age-appropriate safety rules, and a help system that records recurring breakdowns. It also distinguishes household assistance from surveillance and teacher competence from personal ownership of equipment. The article does not score the digital literacy of any group. Its contribution is a relational model for evaluating whether the combined system allows people to access, judge, communicate, protect, and recover while completing authentic educational tasks.",
     "keywords": [
@@ -3069,6 +3224,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Dolores Andag"
     ],
+    "authorDetails": {
+      "Dolores Andag": "TIC, Mauan Elementary School, Bambang"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Barangay pandemic programs operated where national rules met household realities. This conceptual review defines effectiveness as a reliable service chain rather than the number of ordinances, announcements, or activities completed. Literature and Philippine policy available through 2021 are organized around five linked functions: detecting a concern, assessing urgency, connecting residents to health or social services, sustaining essential support, and documenting correction. The synthesis shows that a visible program can still fail when residents cannot report safely, case information stops at collection, referral routes are unclear, relief rules are opaque, or local workers lack protection. It proposes a Barangay Response Service Chain with minimum evidence for each handoff and an equity check for people facing disability, language, transport, income, or digital barriers. The article is an analytic review, not an evaluation of a named barangay, and reports no invented beneficiaries or outcome rates. Its contribution is a practical framework for examining whether local response functions connect from first contact to resolution.",
     "keywords": [
@@ -3097,6 +3255,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Shiella Buhong"
     ],
+    "authorDetails": {
+      "Shiella Buhong": "Tlll Nantawakan Primary School"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Modular distance learning is frequently judged by distribution and submission, although elementary learners require guidance, feedback, and repeated opportunities to recover from misunderstanding. This conceptual review defines effectiveness as a complete learning cycle rather than successful packet circulation. Evidence and policy available through 2021 are organized into five functions: orient the learner and caregiver, activate prior knowledge, support an independent attempt, interpret returned evidence, and provide a timely next step. The Elementary Module Learning Cycle distinguishes essential learning from page completion and assigns caregivers a bounded role that does not depend on subject expertise. It recommends readable directions, predictable weekly maps, embedded help cues, short diagnostic tasks, multiple response modes, and a return system that records missing or heavily assisted work without penalizing the learner. The framework also treats distribution failure, comprehension difficulty, and feedback delay as separate implementation problems. This article does not compare learner outcomes or claim that modules are universally effective. It offers criteria for determining whether modular delivery functions as instruction for children whose independence, reading ability, and household support differ substantially.",
     "keywords": [
@@ -3125,6 +3286,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Veronica Claudio"
     ],
+    "authorDetails": {
+      "Veronica Claudio": "Tlll, Kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Teacher-made video lessons and digital materials are often evaluated through views, duration, or learner preference, although these measures do not establish learning. This conceptual review defines effectiveness as an evidence chain connecting an instructional objective, an economical representation, an active learner response, accessible delivery, and feedback that changes the next task. Multimedia research available through 2021 suggests that digital materials become less useful when decoration competes with explanation, videos are long and passive, controls are difficult to use, or the product cannot function under limited bandwidth. The proposed Instructional Media Evidence Chain asks teachers to script the decision learners must make, segment content around meaningful units, pair explanation with a prompt or practice, provide captions and offline alternatives, and collect a small indicator of understanding. It distinguishes production quality from instructional quality and recommends reuse only after reviewing error evidence. The article does not compare platforms or estimate achievement effects. It offers criteria for designing and evaluating teacher-made resources according to what learners can do after using them.",
     "keywords": [
@@ -3153,6 +3317,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Vincent Lumicquio"
     ],
+    "authorDetails": {
+      "Vincent Lumicquio": "Tlll Kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Flexible work arrangements do not produce productivity by location alone. Their effects depend on task fit, autonomy, coordination, measurement, technology, and recovery. This conceptual review organizes evidence available through 2021 into a Flexible Work Productivity Agreement: define the output, select where and when the task can be performed, establish coordination windows, provide the required resources, and review performance together with well-being. The framework distinguishes flexibility from permanent availability and rejects activity signals such as online status or message volume as universal productivity measures. It also recognizes that home conditions, disability, care responsibilities, role seniority, and access to equipment shape the value of flexibility. Managers are encouraged to use team-level service standards, documented handoffs, protected focus periods, and outcome measures with quality and timeliness checks. Employees need a route to revise arrangements when isolation, overload, or inequity appears. This article does not estimate productivity gains or recommend one model for all occupations. It provides criteria for matching work design with task requirements and human sustainability.",
     "keywords": [
@@ -3181,6 +3348,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Sheryl Alisen"
     ],
+    "authorDetails": {
+      "Sheryl Alisen": "Tlll Kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Printed modules can preserve mathematics practice when classroom contact is interrupted, but distribution alone does not establish learning. This conceptual review examines achievement as the product of a feedback loop among task interpretation, worked examples, independent practice, error evidence, and instructional response. Evidence through 2021 suggests that modular mathematics becomes fragile when prerequisite gaps are invisible, examples display procedures without reasoning, answer keys replace diagnosis, and delayed feedback allows misconceptions to consolidate. The article proposes a Worked-Example Feedback Loop in which each module identifies prerequisite knowledge, models a complete solution with self-explanation prompts, sequences practice by variation, collects interpretable learner work, and routes errors to a targeted response. The approach protects learner authorship by assigning caregivers a support role rather than asking them to teach unfamiliar procedures. It also recommends separating module completion, procedural accuracy, and conceptual transfer in assessment. This is a design framework, not an empirical estimate of achievement. Its purpose is to make the instructional mechanisms inside modular delivery visible and testable.",
     "keywords": [
@@ -3209,6 +3379,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Helen Dangpas"
     ],
+    "authorDetails": {
+      "Helen Dangpas": "Tlll kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Social isolation during the pandemic altered adolescents' peer contact, school routines, autonomy, family relationships, physical activity, and access to help. This conceptual review avoids treating isolation as a uniform exposure or every distress response as a disorder. Evidence through 2021 is organized into an Adolescent Connection and Care Pathway: notice change, restore predictable routine, create meaningful connection, strengthen coping and agency, and escalate concerns through a safe referral route. The framework distinguishes physical separation from loneliness and emphasizes that digital contact can be protective, neutral, or harmful depending on quality, exclusion, sleep disruption, and online risk. Schools and communities are encouraged to use low-pressure contact, confidential check-ins with a clear purpose, peer and family support, activity and sleep routines, and tiered professional care. Screening is recommended only when valid tools, trained interpretation, privacy, and response capacity are present. The article does not estimate prevalence or diagnose adolescents. It offers a prevention-to-referral model that recognizes developmental needs while avoiding automatic medicalization of understandable distress.",
     "keywords": [
@@ -3237,6 +3410,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Novelyn Tayaban"
     ],
+    "authorDetails": {
+      "Novelyn Tayaban": "Tlll Kasibu Central School"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Remote education expanded parental involvement while blurring the boundary between support and substitute teaching. This conceptual review examines involvement as a negotiated family-school relationship rather than a single amount of participation. Evidence through 2021 is organized around five roles: prepare the learning conditions, encourage learner agency, observe progress, communicate evidence, and refer instructional problems to the teacher. The proposed Family-School Support Boundary protects parents from being held responsible for curriculum delivery and protects assessment from answers produced by adults. It recognizes that employment, household care, language, education, disability, connectivity, and device sharing shape what families can reasonably provide. The framework recommends weekly demand maps, role-specific guidance, disclosure of assistance, predictable contact routes, and differentiated support for families facing higher coordination costs. It also distinguishes productive involvement from constant monitoring or control. The article does not measure parental participation or claim that more involvement always improves achievement. Its purpose is to define equitable, observable roles through which parents and schools can coordinate without transferring professional teaching obligations to the household.",
     "keywords": [
@@ -3265,6 +3441,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Karen Faye Soberano"
     ],
+    "authorDetails": {
+      "Karen Faye Soberano": "TIC Bambang District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "School reopening is not a single decision made before learners return; it is a sequence of readiness judgments that must remain valid while conditions change. This conceptual review organizes guidance available through 2021 into five gates: governance and authority, site and movement controls, continuity of teaching, protection and support of people, and surveillance with correction. A school passes a gate only when responsibilities, minimum resources, operating routines, exception routes, and evidence of practice are visible. The framework distinguishes written compliance from operational readiness and rejects the assumption that one checklist score can represent every school. It also treats remote-learning continuity, disability access, staff workload, household communication, and rapid response to symptoms as integral to reopening rather than secondary concerns. Tabletop exercises and small pilots are proposed as stronger evidence than policy documents alone. This article does not certify any school or predict transmission. Its contribution is a gate-based method for determining what can proceed, what requires mitigation, and what conditions should pause or modify face-to-face activity.",
     "keywords": [
@@ -3293,6 +3472,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Lucila Dulnuan"
     ],
+    "authorDetails": {
+      "Lucila Dulnuan": "Tlll Kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Prolonged school closures reduced direct opportunities for teachers to hear learners read, examine errors, and adjust instruction. The resulting concern is often summarized as reading difficulty, although the breakdown may occur in access to print, word recognition, fluency, oral language, background knowledge, or comprehension. This conceptual review proposes a Reading Difficulty Localization Ladder that moves from learning opportunity to increasingly complex reading processes. Evidence through 2021 supports brief, targeted checks rather than assigning a broad label from a single passage or completion record. The ladder begins by verifying access and language, then examines decoding, connected-text fluency, meaning at sentence and passage levels, and transfer to unfamiliar text. Each rung is paired with a distinct response and a rule for referral when progress remains limited. The framework also recommends short daily practice, decodable or appropriately leveled text, oral interaction, and feedback that preserves learner dignity. This article does not estimate prevalence or diagnose a reading disorder. It provides a structured route for locating instructional need after disrupted schooling.",
     "keywords": [
@@ -3322,6 +3504,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Mylene Santos"
     ],
+    "authorDetails": {
+      "Mylene Santos": "Tlll Kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Recovery for restaurants and other small enterprises is not a return to the pre-crisis routine. Restrictions, customer risk perceptions, input volatility, debt, and changed channels require owners to rebuild an operating model under uncertainty. This conceptual review proposes a Small-Enterprise Recovery Portfolio with five simultaneous decisions: establish a safe and credible offer, understand unit economics and cash runway, build a reliable fulfillment route, run bounded market experiments, and define review or exit triggers. Evidence through 2021 suggests that digital promotion is insufficient when stock, labor, payment, packaging, delivery, and customer recovery remain disconnected. The framework encourages a minimum viable offer rather than an expanded menu, contribution and cash-horizon records rather than sales alone, channel-specific procedures, and small tests with explicit success and loss limits. Assistance is most useful when matched to the actual bottleneck, whether authorization, demand, capability, logistics, or finance. The article does not estimate survival or revenue effects. It offers a disciplined recovery method for protecting scarce cash while creating evidence about what the enterprise can sustain.",
     "keywords": [
@@ -3350,6 +3535,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Sunny Binando"
     ],
+    "authorDetails": {
+      "Sunny Binando": "School Head, Napu Toyal National High School"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Remote education can make engagement difficult to observe. Logins, message responses, attendance, and submitted files capture only fragments of behavioral participation and may conceal low value, confusion, isolation, or constrained access. This conceptual review proposes a Remote Engagement Engine built from five interacting conditions: meaningful value, feasible agency, achievable challenge, social connection, and responsive feedback. Evidence available through 2021 suggests that motivation is weakened when workload is fragmented, choices are superficial, tasks provide little evidence of progress, or contact is limited to reminders about missing work. The framework recommends a visible purpose, bounded choice, short success cycles, predictable teacher presence, peer contribution, and recovery routes after absence. It distinguishes disengagement from access failure and discourages punitive escalation before the barrier is understood. Engagement is monitored through patterns across preparation, participation, strategy, explanation, help-seeking, and persistence rather than one platform metric. The article does not estimate motivation or identify a universal engagement intervention. Its contribution is a design model linking students' reasons and capabilities to observable participation over time.",
     "keywords": [
@@ -3378,6 +3566,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Karen Humiwat"
     ],
+    "authorDetails": {
+      "Karen Humiwat": "TIC Kasibu East District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Teacher stress during emergency education is often discussed as an individual coping problem even when workload is produced by institutional design. This conceptual review distinguishes task volume, task fragmentation, emotional demand, decision uncertainty, and recovery opportunity. Evidence through 2021 is interpreted through a job-demands and resources perspective and organized into a Workload Recovery Ledger. The ledger asks schools to identify each recurring demand, its educational purpose, time pattern, duplication, responsible owner, available resource, and recovery protection. The synthesis argues that wellness seminars cannot compensate for conflicting deadlines, parallel reporting channels, continuous availability, or unbounded emotional labor. Individual coping remains valuable, but it should operate after unnecessary demands are removed and essential work is prioritized. The proposed framework links workload review with clear service standards, communication windows, escalation routes, peer support, and periodic stop decisions. This article reports no stress prevalence or intervention effect. It offers an organizational method for making invisible work visible and for evaluating whether coping support is matched by changes in working conditions.",
     "keywords": [
@@ -3406,6 +3597,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Agustina Basinag"
     ],
+    "authorDetails": {
+      "Agustina Basinag": "Tlll, kayapa District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "Women were central to household and community continuity during the pandemic, yet the work through which resilience was produced was often unpaid, informal, or absent from program records. This conceptual review examines resilience through five interconnected domains: care and domestic labor, livelihood adaptation, health and food management, mutual-aid networks, and participation in decisions. Evidence through 2021 indicates that describing women as naturally resilient can conceal unequal time burdens, exposure, income loss, violence risk, and limited authority over resources. The proposed Care-to-Collective Resilience Map records contributions together with cost, control, support, safety, and voice. It asks programs to reduce burdens rather than merely celebrate them, recognize informal coordination, provide accessible services and social protection, and include diverse women in the decisions that affect their work. The framework avoids treating women as one homogeneous group and considers age, disability, household structure, livelihood, and location. This article does not estimate gender effects or represent the experience of a specific community. It offers an equity-oriented method for evaluating whether resilience initiatives sustain the people who make collective coping possible.",
     "keywords": [
@@ -3434,6 +3628,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Fe Dinero"
     ],
+    "authorDetails": {
+      "Fe Dinero": "MTl Kasibu Central School"
+    },
     "articleType": "Strategic Review",
     "abstract": "Lockdown restrictions did not merely reduce demand; they broke the ordinary route by which customers discovered, evaluated, purchased, received, and repurchased from microenterprises. This strategic review examines alternative marketing as the redesign of that route rather than a shift to social-media promotion alone. Evidence available through 2021 is organized into four operating jobs: making the offer discoverable, reducing uncertainty, completing a low-friction transaction, and fulfilling safely and reliably. The synthesis shows why tactics that generate attention may fail when payment, inventory, delivery, or customer recovery is weak. It also considers low-technology strategies such as neighborhood resellers, pre-order schedules, product bundles, and shared delivery. A minimum viable marketing system is proposed for resource-constrained firms, together with measures tied to orders and repeat business rather than likes. The article is a conceptual review and does not claim performance data from particular enterprises.",
     "keywords": [
@@ -3462,6 +3659,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Anabelle Sadinas"
     ],
+    "authorDetails": {
+      "Anabelle Sadinas": "Tlll Abatan Elementary School"
+    },
     "articleType": "Integrative Review",
     "abstract": "Home-based learning transferred a substantial part of educational coordination into households without transferring the time, training, equipment, or authority ordinarily available in schools. This integrative review reframes parental difficulty as a coordination problem rather than a deficit in commitment. Evidence available through 2021 is organized around five connected tasks: interpreting school requirements, arranging household time and space, supporting learner effort without replacing it, maintaining contact with teachers, and protecting family well-being. The review shows why a parent can be highly involved yet unable to sustain the expected routine when work schedules, device sharing, unfamiliar content, language, or delayed feedback converge. It proposes a Household Learning Coordination model that separates the responsibilities of schools, teachers, learners, and caregivers and uses a weekly learning map, a single help route, and escalation rules for unresolved barriers. The article is a conceptual synthesis and does not estimate the prevalence of parental challenges in a specific community.",
     "keywords": [
@@ -3490,6 +3690,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Rosemarie Copero"
     ],
+    "authorDetails": {
+      "Rosemarie Copero": "Tlll, Alloy Elementary School, Alloy, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Behavioral and Policy Review",
     "abstract": "Compliance with health and safety protocols is often described as an individual choice, yet adherence depends on whether guidance is trusted, understandable, materially possible, socially supported, and fairly enforced. This behavioral and policy review synthesizes evidence available through 2021 and develops a Feasible Compliance model with five conditions: credible guidance, practical capability, supportive norms, proportionate enforcement, and corrective learning. The model explains why repeated reminders may fail when households lack masks, water, space, transport alternatives, income protection, or confidence that rules are consistently applied. It also distinguishes observation of behavior from assumptions about motivation. The article proposes a local compliance audit that records the required action, the barrier, the responsible authority, the enabling measure, and the review date. It argues that communication and enforcement should be paired with resources and grievance routes. This is a conceptual synthesis; it does not calculate compliance rates or assess a named community.",
     "keywords": [
@@ -3518,6 +3721,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Karen Damaso"
     ],
+    "authorDetails": {
+      "Karen Damaso": "Tlll Kayapa District"
+    },
     "articleType": "Methodological Review",
     "abstract": "Printed self-learning material is not simply classroom content transferred to paper. It is an instructional interface expected to explain, guide practice, elicit evidence, and support correction when the teacher is not physically present. This methodological review converts established instructional-design principles and Philippine continuity guidance into a build-test-revise protocol. Four forms of validity are distinguished: curricular accuracy, instructional coherence, learner usability, and production reliability. Expert review is necessary for the first two but cannot substitute for observation of learners using the material. The proposed workflow begins with a competency map, proceeds through prototype and cognitive tryout, and ends with print inspection, controlled release, error logging, and version management. The article also identifies common validation errors, including reliance on global mean ratings, validators with indistinguishable roles, and claims of effectiveness made without learner-outcome evidence. The result is a practical quality-assurance model rather than an evaluation of a particular module.",
     "keywords": [
@@ -3546,6 +3752,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "James Lamsis"
     ],
+    "authorDetails": {
+      "James Lamsis": "Pl Aritao District"
+    },
     "articleType": "Policy Analysis",
     "abstract": "Rural barangays often maintain disaster plans for storms, floods, landslides, or earthquakes while public-health communication is managed through a separate set of routines. COVID-19 demonstrated the cost of that separation. This policy analysis connects the prevention, preparedness, response, and recovery responsibilities of local disaster governance with risk communication, surveillance, referral, and continuity of essential services. It proposes a household-to-barangay preparedness loop built around five functions: knowing local risk, translating warning into action, detecting and referring health threats, sustaining essential needs, and learning after exercises or events. Preparedness is judged by observable capability rather than the existence of a plan or attendance at a seminar. The article offers drill scenarios, inclusion checks, and simple records suitable for low-resource settings. It is a conceptual and documentary analysis; it does not measure awareness levels in any named barangay.",
     "keywords": [
@@ -3574,6 +3783,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Crispina Caoili"
     ],
+    "authorDetails": {
+      "Crispina Caoili": "Tlll Abatan Elementary School"
+    },
     "articleType": "Supply-Chain Review",
     "abstract": "Market closure interrupts a circuit rather than a single selling event. Farmers lose a destination for perishable harvests, vendors lose foot traffic and working capital, transporters lose viable routes, and households lose familiar access points. This supply-chain review traces five connected functions: production planning, aggregation, transport, exchange, and market feedback. Philippine and international evidence available through 2021 indicates that movement restrictions and uneven local enforcement could create bottlenecks even when agricultural production continued. The article proposes a Local Food-Market Circuit model for designing temporary markets, pickup points, mobile selling, institutional procurement, and digital ordering without ignoring grading, payment, cold storage, health protection, or unsold-product risk. It also separates emergency disposal reduction from long-term market development. The framework is conceptual and does not estimate losses among farmers or vendors in a particular municipality.",
     "keywords": [
@@ -3602,6 +3814,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Alice Dulnuan"
     ],
+    "authorDetails": {
+      "Alice Dulnuan": "Tlll Domang Elementary School, Kasibu West District"
+    },
     "articleType": "Conceptual Review",
     "abstract": "The initial community quarantine confronted small businesses with simultaneous restrictions on premises, workers, suppliers, customers, and cash flow. This conceptual review examines the early crisis as a sequence of operating decisions rather than a uniform experience of closure. Evidence through 2021 is organized around five questions: whether the firm could legally and safely operate, preserve liquidity, maintain a minimum supply route, reach viable demand, and decide what to pause, adapt, or stop. The synthesis emphasizes that digital promotion could not compensate for failed inventory, payment, or delivery arrangements, and that reopening did not automatically restore demand or working capital. It proposes a Small-Business Continuity Sequence supported by a daily cash horizon, a minimum viable offer, explicit supplier alternatives, and predefined decision triggers. The framework is designed for micro and small firms with limited managerial capacity. It is a non-empirical model and does not claim that all sectors or localities experienced quarantine in the same way.",
     "keywords": [
@@ -3630,6 +3845,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Reynalyn Serafino"
     ],
+    "authorDetails": {
+      "Reynalyn Serafino": "Tlll Kayapa District"
+    },
     "articleType": "Policy Review",
     "abstract": "Lockdowns affected food security through more than temporary shortages. For low-income households, restrictions could reduce earnings, change food prices, limit transport, interrupt school feeding, and narrow access to markets at the same time. This policy review organizes evidence through four household pressures: income loss, acquisition barriers, diet compression, and instability over time. It distinguishes food availability in the wider market from a household's ability to obtain, prepare, and sustain an adequate diet. The synthesis argues that relief measured only by the number of packs distributed can miss timeliness, nutritional quality, household composition, and the cost of repeated access. A Household Food Security Pressure model is proposed, combining rapid income support, geographically distributed acquisition routes, nutrition-sensitive assistance, and monitoring of repeated coping strategies. The model is intended for local planning and future empirical testing; it does not report new household data or attribute a single outcome to quarantine alone.",
     "keywords": [
@@ -3658,6 +3876,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Judith Lucas"
     ],
+    "authorDetails": {
+      "Judith Lucas": "MTl Kayapa District"
+    },
     "articleType": "Critical Interpretive Review",
     "abstract": "Discussions of community resilience often extract visible practices—seed saving, communal labor, traditional forecasting, or mutual aid—while overlooking the relationships and authority that make those practices meaningful. This critical interpretive review examines Indigenous and local knowledge as a living system of observation, obligation, memory, and governance. It brings disaster-risk scholarship into conversation with rights-based instruments relevant to the Philippines. Four propositions organize the synthesis: knowledge is place-based and dynamic; reciprocity is infrastructure; ecological practice links livelihood and risk; and collaboration is legitimate only when communities share authority over knowledge use. The article rejects both romanticization and dismissal. Local practices cannot replace public investment or scientific services, but formal programs can also weaken resilience when they appropriate knowledge, bypass customary institutions, or standardize away local variation. A CARE framework—Consent, Authority, Reciprocity, and Evidence-in-context—is proposed for respectful documentation and co-production.",
     "keywords": [
@@ -3686,6 +3907,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Victoria Baguilat"
     ],
+    "authorDetails": {
+      "Victoria Baguilat": "P1 Malabaing Elementary School"
+    },
     "articleType": "Critical Review",
     "abstract": "Community quarantine altered far more than the location of schooling. It changed daily structure, peer contact, family roles, exposure to illness and loss, economic security, instructional workload, and access to school-based support. This critical review examines psychological effects through pathways rather than treating teachers and students as a single population or quarantine as a uniform exposure. Four pathways are identified: threat and uncertainty, disruption of routine and role, social disconnection, and unequal access to protective resources. The review distinguishes understandable distress from clinical diagnosis and cautions schools against using brief screening as a substitute for qualified assessment. A School Well-Being Pathway model is proposed, combining clear communication, predictable workload, routine connection, tiered referral, staff support, and monitoring of exclusion. The article does not estimate prevalence or diagnose any participant. Its contribution is a framework for designing school responses that reduce avoidable stressors while linking people with appropriate professional care.",
     "keywords": [
@@ -3714,6 +3938,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Andrea Mae Ramos"
     ],
+    "authorDetails": {
+      "Andrea Mae Ramos": "Tlll KVNHS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Integrative Review",
     "abstract": "Emergency remote teaching placed public-school teachers inside a delivery system that was being assembled while it was already in use. This integrative review distinguishes teacher readiness from simple confidence with technology. Readiness is treated as a chain of five capacities: dependable access, instructional redesign, assessment judgment, learner contact, and organizational support. Literature and policy documents available through 2021 were read comparatively, with attention to the difference between planned online learning and temporary emergency provision. The review finds that individual competence can be neutralized by unstable connectivity, unclear school routines, excessive preparation demands, or the absence of workable low-technology alternatives. It proposes a school readiness dashboard and a staged professional-learning model organized around recurring teaching decisions rather than isolated software training. The article offers an analytic framework, not prevalence estimates or evidence of causal impact.",
     "keywords": [
@@ -3742,6 +3969,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Arcelie Benito"
     ],
+    "authorDetails": {
+      "Arcelie Benito": "Tlll Kasibu Central School"
+    },
     "articleType": "Conceptual Review",
     "abstract": "COVID-19 required school leaders to make rapid decisions across health protection, learning continuity, staff work, family communication, resource allocation, and student welfare. This conceptual review argues that crisis leadership is not a sequence of announcements but a recurring cycle of sensemaking, prioritization, coordination, care, and learning. Evidence through 2021 is synthesized into a School Crisis Leadership Cycle designed for institutions with limited staff and incomplete information. The cycle begins with a verified situation picture, converts that picture into a small set of protected priorities, assigns decision rights and communication routes, monitors staff and learner burden, and records changes for the next cycle. The article distinguishes strategic decisions from routine reporting and proposes a minimum crisis register containing the issue, evidence, affected groups, owner, action, trigger, and review date. The framework is normative and testable; it does not evaluate a particular principal, school, or division.",
     "keywords": [
@@ -3770,6 +4000,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Lea Pahigdana"
     ],
+    "authorDetails": {
+      "Lea Pahigdana": "KVNHS, Kongkong, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Scoping Review",
     "abstract": "This scoping review examines why device ownership and internet availability are inadequate proxies for students’ ability to participate in remote education. Drawing on Philippine and international evidence available through 2021, it reconstructs access as a journey: obtaining a usable device, reaching a stable connection, affording repeated use, finding time and space to study, completing platform-specific tasks, and recovering when a link fails. Rurality shapes each step through distance, market coverage, electricity, transport, and household livelihood patterns, but rural communities are not homogeneous. The synthesis introduces the concept of an access threshold: participation occurs only when all minimum conditions for a specific learning task are met at the same time. It recommends task-level access audits, offline-first design, and monitoring of failed attempts rather than enrollment alone. No local survey data are claimed.",
     "keywords": [
@@ -3798,6 +4031,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Grace Humiwat"
     ],
+    "authorDetails": {
+      "Grace Humiwat": "Tlll Paquet Elementary School"
+    },
     "articleType": "Integrative Review",
     "abstract": "The emergency transition to online education made digital competence visible, but it also narrowed the concept to familiarity with devices and platforms. This integrative review treats competence as a chain of professional decisions: selecting an accessible tool, organizing content for mediated learning, enabling interaction, assessing evidence, protecting data and well-being, and improving through reflection. DigCompEdu, technological pedagogical content knowledge, and early pandemic studies are synthesized into a Digital Teaching Decision Chain. The review argues that operational fluency has educational value only when it supports a defined learner action and remains feasible under actual device, connectivity, and household conditions. It proposes evidence for each competence, including task samples, accessibility checks, feedback records, and privacy decisions, rather than self-confidence alone. Professional learning is organized around recurring teaching problems and peer review. This is a conceptual article and does not rate teachers or claim that one platform improves learning.",
     "keywords": [
@@ -3826,6 +4062,9 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "authors": [
       "Phoebe Sadinas"
     ],
+    "authorDetails": {
+      "Phoebe Sadinas": "KNAS, Kasibu, Nueva Vizcaya"
+    },
     "articleType": "Communication-Policy Review",
     "abstract": "Social media allowed government offices and schools to publish rapidly during the COVID-19 emergency, but publication is not the same as successful public information. This communication-policy review treats dissemination as a service with five tests: authority, findability, comprehension, actionability, and correctability. Evidence through 2021 shows that platform reach can coexist with exclusion, message overload, impersonation, outdated posts, rumor circulation, and unanswered public questions. A two-lane model is proposed. The public lane issues short, dated, shareable instructions; the record lane preserves the full advisory, version history, contact point, and correction. Social media is positioned as one layer in a redundant channel system that includes text, print, websites, hotlines, and community intermediaries. The article develops a message card, correction protocol, and operational metrics that go beyond follower counts. It is a conceptual synthesis and does not evaluate a particular agency or school.",
     "keywords": [
@@ -4551,28 +4790,6 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
   },
   {
     "journalId": "multidisciplinary-international-theses-and-articles-journal",
-    "title": "Pedagogical Practices and Learner Engagement Among Public Elementary Schools in the Division of Tarlac Province: Basis for a Technology-Enhanced Instructional Program",
-    "authors": [
-      "Roxanne P. Urzame"
-    ],
-    "articleType": "Research Article",
-    "abstract": "This study investigated pedagogical practices and learner engagement in public elementary schools as a basis for a technology-enhanced instructional program.",
-    "volume": "1",
-    "issue": "4",
-    "issueLabel": "Issue No. 4",
-    "pages": "131–142",
-    "pdfFile": "assets/uploads/journal-archive/volume-1-issue-4/roxanne-urzame-learner-engagement.pdf",
-    "featured": false,
-    "active": true,
-    "id": "volume-1-issue-4-learner-engagement",
-    "keywords": [],
-    "publicationDate": "",
-    "originalPublicationPeriod": "",
-    "digitizedDate": "",
-    "doi": ""
-  },
-  {
-    "journalId": "multidisciplinary-international-theses-and-articles-journal",
     "title": "Pedagogy of Absence: Why Classroom Walkthroughs Rarely Change Teaching Practices",
     "authors": [
       "Rosendo N. Labrador"
@@ -4771,28 +4988,6 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
   },
   {
     "journalId": "multidisciplinary-international-theses-and-articles-journal",
-    "title": "Reading Comprehension Challenges Among Grade 6 Learners: Basis for a Reading Mentorship Program",
-    "authors": [
-      "Mary Cris M. Aguilar"
-    ],
-    "articleType": "Research Article",
-    "abstract": "This study investigated reading comprehension challenges among Grade 6 learners and proposed a reading mentorship program.",
-    "volume": "1",
-    "issue": "4",
-    "issueLabel": "Issue No. 4",
-    "pages": "1–13",
-    "pdfFile": "assets/uploads/journal-archive/volume-1-issue-4/mary-aguilar-reading-comprehension.pdf",
-    "featured": false,
-    "active": true,
-    "id": "volume-1-issue-4-reading-comprehension",
-    "keywords": [],
-    "publicationDate": "",
-    "originalPublicationPeriod": "",
-    "digitizedDate": "",
-    "doi": ""
-  },
-  {
-    "journalId": "multidisciplinary-international-theses-and-articles-journal",
     "title": "Reading Comprehension Enhancement Program in Tarlac South A District: Enhancing Filipino Literacy Among Grade 4 Learners",
     "authors": [
       "Rosalia L. Cunanan"
@@ -4807,28 +5002,6 @@ window.SHIRLEY_JOURNAL_ARTICLES = [
     "featured": false,
     "active": true,
     "id": "volume-1-issue-3-reading-comprehension",
-    "keywords": [],
-    "publicationDate": "",
-    "originalPublicationPeriod": "",
-    "digitizedDate": "",
-    "doi": ""
-  },
-  {
-    "journalId": "multidisciplinary-international-theses-and-articles-journal",
-    "title": "Reading Motivation and Reading Anxiety Among Readers: Basis for an Informational Literacy Development Program",
-    "authors": [
-      "Elvira T. Guerrero"
-    ],
-    "articleType": "Research Article",
-    "abstract": "This study examines relationships among reading motivation, reading anxiety, and reading outcomes as a basis for an informational literacy development program.",
-    "volume": "1",
-    "issue": "4",
-    "issueLabel": "Issue No. 4",
-    "pages": "40–51",
-    "pdfFile": "assets/uploads/journal-archive/volume-1-issue-4/elvira-guerrero-reading-motivation.pdf",
-    "featured": false,
-    "active": true,
-    "id": "volume-1-issue-4-reading-motivation",
     "keywords": [],
     "publicationDate": "",
     "originalPublicationPeriod": "",

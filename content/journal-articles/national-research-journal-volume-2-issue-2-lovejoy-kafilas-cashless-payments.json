@@ -5,6 +5,9 @@
   "authors": [
     "Lovejoy Kafilas"
   ],
+  "authorDetails": {
+    "Lovejoy Kafilas": "Tlll KNAS, Kasibu, Nueva Vizcaya"
+  },
   "articleType": "Conceptual Review",
   "abstract": "For a microbusiness, adopting cashless payment or online selling is not completed by opening an account or social-media page. A transaction must remain reliable from discovery and order confirmation through payment, fulfillment, reconciliation, and recovery. This conceptual review organizes evidence available through 2021 into a Digital Transaction Reliability Ladder. The framework explains why promotional reach can grow while losses, disputes, and owner workload also increase. It recommends a minimum catalog, explicit order and cutoff rules, separate verification of payment, documented fulfillment, daily reconciliation, customer-data limits, and fallback routes for connectivity or platform failure. Adoption should be staged according to customer need, transaction volume, fees, device access, fraud exposure, and the owner's capacity to maintain records. Cash remains a legitimate parallel option where exclusion would otherwise occur. The article does not estimate adoption rates or profitability and does not endorse a specific provider. Its contribution is a task-based method for deciding whether a digital channel creates dependable sales rather than merely online presence.",
   "keywords": [

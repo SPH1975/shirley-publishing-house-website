@@ -3,8 +3,11 @@
   "journalId": "national-research-journal",
   "title": "Agricultural Production and Supply-Chain Disruptions During the Pandemic",
   "authors": [
-    "Jocelyn Napaod"
+    "Joy Caronilla"
   ],
+  "authorDetails": {
+    "Joy Caronilla": "MTll Abatan Elementary School, Dupax del Norte"
+  },
   "articleType": "Conceptual Review",
   "abstract": "Pandemic disruptions in agriculture did not occur at one point. They moved through input access, farm labor and timing, aggregation, transport, exchange, and market information. This conceptual review proposes a Farm-to-Market Continuity Map for locating the earliest broken function and selecting a response that protects both food availability and producer livelihood. Evidence available through 2021 shows that aggregate production figures can conceal losses caused by delayed seed or feed, labor restrictions, rejected perishables, fragmented permits, missing buyers, and weak demand signals. The framework treats supply chains as coordinated services rather than a line of commodities. It recommends time-critical input classification, shared production calendars, temporary aggregation protocols, harmonized transport documents, explicit transaction terms, and two-way market feedback. Digital platforms are considered useful only when payment, grading, logistics, and dispute resolution are defined. The article does not estimate output, price, or income effects. Its contribution is an operational map for distinguishing production constraints from coordination failures and for designing continuity measures around perishability and timing.",
   "keywords": [
