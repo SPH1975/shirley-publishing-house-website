@@ -1,0 +1,46 @@
+{
+  "journalId": "national-research-journal",
+  "title": "Influence Of School Heads’ Values and Beliefs on Leadership Styles Through Philosophical Perspectives in Public Elementary Schools In The Northern Districts of Nueva Vizcaya",
+  "authors": [
+    "Rodalyn M. Aspiras",
+    "Teddy A. Buduan",
+    "Jane Allelie A. Torres",
+    "Leamar L. Malenab",
+    "Shellaine D. Dulnuan",
+    "Juanita B. Pascua",
+    "Jubert B. Oligo"
+  ],
+  "authorDetails": {
+    "Rodalyn M. Aspiras": "Nueva Vizcaya State University, Bayombong Campus",
+    "Teddy A. Buduan": "Nueva Vizcaya State University, Bayombong Campus",
+    "Jane Allelie A. Torres": "Nueva Vizcaya State University, Bayombong Campus",
+    "Leamar L. Malenab": "Nueva Vizcaya State University, Bayombong Campus",
+    "Shellaine D. Dulnuan": "Nueva Vizcaya State University, Bayombong Campus",
+    "Juanita B. Pascua": "Nueva Vizcaya State University, Bayombong Campus",
+    "Jubert B. Oligo": "Nueva Vizcaya State University, Bayombong Campus"
+  },
+  "articleType": "Research Article",
+  "abstract": "This study examined the influence of school heads’ values and beliefs on their leadership styles through the mediating role of philosophical perspectives in selected public elementary schools in the Northern Districts of Nueva Vizcaya. A quantitative descriptive-correlational design was employed using Partial Least Squares Structural Equation Modeling (PLS-SEM) via WarpPLS 7.0. Data were gathered from 114 teachers across 38 public elementary schools using a researcher-developed questionnaire validated by experts and pilot-tested, obtaining Cronbach’s alpha coefficients ranging from 0.929 to 0.989 across all constructs, indicating excellent reliability. Findings revealed that values and beliefs significantly influenced philosophical perspectives (β = 0.744, p < 0.001) and leadership styles directly (β = 0.369, p < 0.001). Philosophical perspectives significantly influenced leadership styles (β = 0.682, p < 0.001) and partially mediated the relationship between values and beliefs and leadership styles, with a significant indirect effect (β = 0.507, p < 0.001). Results suggest that school heads’ values and beliefs shape leadership practices both directly and more strongly through their philosophical orientations. Integrating values formation and philosophical reflection into leadership development programs is recommended.",
+  "keywords": [
+    "School Heads",
+    "Values and Beliefs",
+    "Philosophical Perspectives",
+    "Leadership Styles",
+    "Educational Leadership",
+    "Leadership Development",
+    "PLS-SEM",
+    "Public Elementary Schools",
+    "Philippines"
+  ],
+  "volume": "7",
+  "issue": "2",
+  "issueLabel": "July–December 2026",
+  "publicationDate": "2026",
+  "originalPublicationPeriod": "July–December 2026",
+  "pages": "18–50",
+  "doi": "",
+  "pdfFile": "assets/uploads/journal-archive/national-research-journal/volume-7-issue-2/nrj-v7-i2e-aspiras-school-heads-values-and-beliefs.pdf",
+  "featured": false,
+  "active": true,
+  "id": "national-research-journal-volume-7-issue-2-aspiras-school-heads-values-and-beliefs"
+}
