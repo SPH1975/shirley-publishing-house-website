@@ -27,7 +27,7 @@ const absoluteUrl = (value = '') => {
   const clean = String(value || '').trim();
   if (!clean) return '';
   if (/^https?:\/\//i.test(clean)) return clean;
-  return `${siteUrl}/${cleanPath(clean)}`;
+  return `${siteUrl}/${cleanPath(clean).replace(/^(article-nrj-v7-i1-[\w-]+)\.html$/, "$1")}`;
 };
 const formatDate = (value = '') => {
   if (!value) return '';
