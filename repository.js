@@ -368,4 +368,11 @@
   });
 
   render();
+
+  const isbn = new URLSearchParams(window.location.search).get('isbn')?.replace(/[\s-]/g, '');
+  if (/^(?:\d{9}[0-9X]|\d{13})$/.test(isbn)) {
+    const book = items.find(item => item.identifierLabel === 'ISBN' &&
+      String(item.identifier).replace(/[\s-]/g, '') === isbn);
+    if (book) openDialog(book);
+  }
 })();
